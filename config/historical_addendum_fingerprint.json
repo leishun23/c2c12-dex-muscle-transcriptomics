@@ -1,0 +1,23 @@
+{
+  "status": "POST_HOC_AFTER_V3_EXPOSURE_NOT_PREREGISTRATION",
+  "created_utc": "2026-09-21T14:01:35.653978+00:00",
+  "fingerprint": {
+    "source_hashes": {
+      "config/DEX_SIGNATURE_200.csv": "c6e6ad7aaa7d640ad24c3ab85be3645745bb64a5f085997781875bb6711378fa",
+      "config/PUBLIC_ANALYSIS_LOCK.json": "3baf980058ec69763a6699bb160982ea1c65884fc3b7f0fa011ae1fe4289ea4a",
+      "results/integration/D_to_H_program_effects.csv": "56063a01f16b7335e05e7db65883fc24a917a7a561e33f0a583732bb3e4f0bac",
+      "results/integration/D_to_H_program_sample_scores.csv": "a7956976a386adb146e52eb0df62488865f7910fca363f956df9a6b345f2c0de",
+      "results/integration/H_to_D_program_effects.csv": "0c67d0bbb33b30d3d8d86ed3747e91910ff982d7d69290602d50385f6c244e6f",
+      "results/integration/human_discovery_module_weights.csv": "8c8f94be9bd9e1c82542fbada2942b0554a25ee5e7c51ac39f3c6ce734e23556"
+    },
+    "plan_hashes": {
+      "CODEX_BRIEF_TASK.md": "03c652c5cc6d678c1e94794f5bc3ab1511f3c6b98ffdc2b078bf420f7040501f",
+      "config/brief_spec.json": "0f3e391ac55096b12f0484c692a4b6642cbd4f8048128613cdb4b86858a9fc7a",
+      "docs/STATISTICAL_ADDENDUM.md": "301d9fb017f11b0d0369b341cfb2ec4ff0ea39092b3e343280e165ba31ca43ed",
+      "scripts/preflight.py": "cacb58cb7ca7342c290f417edee3a829e23d075e0f444c9a089afb445d985acc",
+      "scripts/fit_cohort_sensitivities.py": "fc0e411f5d2d370f0f87d66ad5bc6733a9f1498a3f927ab6912a6045c3626dbc",
+      "scripts/meta_brief.R": "a635534356c9729bfdc1c1d87387d4558c8de45f1574bf505534c41bdb1bcfa5"
+    }
+  },
+  "scope": "Historical fingerprint retained; portable runtime path/plan hash binding is separately documented, not a new preregistration."
+}

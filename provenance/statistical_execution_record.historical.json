@@ -1,0 +1,40 @@
+{
+  "record_created_utc": "2026-09-21T14:09:03.046181+00:00",
+  "note": "Commands and observed tool outputs recorded after actual execution; timestamp is record creation, not inferred analysis start time",
+  "runtime": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "R": "4.4.3",
+    "metafor": "4.8-0"
+  },
+  "commands": [
+    {
+      "command": "scripts/preflight.py",
+      "executed_by": "root",
+      "result": "PREFLIGHT_COMPLETE source=ORIGINAL_V3_WORKSPACE; lock created before supplements"
+    },
+    {
+      "command": "scripts/fit_cohort_sensitivities.py --baseline-only",
+      "exit_code": 0,
+      "stdout": "{\"status\":\"BASELINE_REPRODUCED\",\"checks\":32,\"added_analyses_run\":false}"
+    },
+    {
+      "command": "scripts/fit_cohort_sensitivities.py",
+      "exit_code": 0,
+      "stdout": "COHORT_SUPPLEMENTS_COMPLETE; post_hoc=true"
+    },
+    {
+      "command": "Rscript scripts/meta_brief.R BRIEF_RUN",
+      "exit_code": 0,
+      "stdout": "META_SUPPLEMENTS_COMPLETE",
+      "warning": "C.UTF-8 locale unavailable; R session used C; no analysis failure"
+    },
+    {
+      "command": "BRIEF_RUN/analysis/verify_supplements.py",
+      "exit_code": 0,
+      "stdout": "PASS 149 checks; no bootstrap/full historical audit rerun"
+    }
+  ]
+}

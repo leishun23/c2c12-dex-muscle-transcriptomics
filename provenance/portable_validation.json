@@ -1,0 +1,631 @@
+{
+  "audit_utc": "2026-10-10T18:17:19.086832+00:00",
+  "scope": "Portable entry execution on isolated full archived inputs; reproduction of existing methods, no new analysis or method changes.",
+  "table_count": 29,
+  "table_row_counts_match": true,
+  "table_columns_match": true,
+  "tables_values_match": 29,
+  "tables_byte_identical": 29,
+  "tables_with_differences": [],
+  "numeric_tolerance": {
+    "relative": 1e-10,
+    "absolute": 1e-12
+  },
+  "figures_count": 12,
+  "figure_files_present": true,
+  "raster_figures_all_pixels_equal": true,
+  "figure_source_tables": 10,
+  "figure_source_tables_values_match": 10,
+  "optional_R_syntax_all_pass": true,
+  "optional_R_packages_loadable": true,
+  "optional_stage_required_files_present": true,
+  "optional_stage_boolean_config_checks_pass": true,
+  "optional_scientific_stages_executed": false,
+  "bootstrap": {
+    "repo_script": "scripts/audit_rebuild.py",
+    "repo_sha256": "a621ba7b57a1fc81fc91c3277be5ce7aef016525f17113aee775e9bac3cc3ebd",
+    "original_recorded_sha256": "a621ba7b57a1fc81fc91c3277be5ce7aef016525f17113aee775e9bac3cc3ebd",
+    "original_current_sha256": "a621ba7b57a1fc81fc91c3277be5ce7aef016525f17113aee775e9bac3cc3ebd",
+    "repeated": false,
+    "resamples_executed_in_this_validation": 0,
+    "unchanged": true
+  },
+  "supplementary_verification_checks": 149,
+  "supplementary_verification_failures": [],
+  "supplementary_zip": {
+    "entries": 31,
+    "crc_pass": true,
+    "manifest_entries": 30,
+    "all_manifest_hashes_match": true
+  },
+  "limitations": [
+    "Optional private/public/external model scripts were parsed and preflighted, not run.",
+    "No bootstrap or vector stage was run here.",
+    "Original participant-level tables are compared locally only and are excluded from repository data.",
+    "Historical formatting text is not evidence of new raw-input or laboratory-record verification.",
+    "R startup reported unsupported C.UTF-8 locale; syntax/package checks and executed meta stage still exited successfully."
+  ],
+  "original_table_hashes_unchanged_since_initial_audit": true,
+  "repository_code_unchanged_during_stage_execution": true,
+  "baseline_execution_record": {
+    "status": "BASELINE_REPRODUCED",
+    "checks": 32,
+    "added_analyses_run": false
+  },
+  "execution_stages": [
+    {
+      "stage": "brief",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "success": true,
+      "code_unchanged_during_execution": true
+    },
+    {
+      "stage": "integration",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "success": true,
+      "code_unchanged_during_execution": true
+    },
+    {
+      "stage": "verify",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "success": true,
+      "code_unchanged_during_execution": true
+    },
+    {
+      "stage": "tables",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "success": true,
+      "code_unchanged_during_execution": true
+    },
+    {
+      "stage": "figures",
+      "attempts": 1,
+      "exit_codes": [
+        0
+      ],
+      "success": true,
+      "code_unchanged_during_execution": true
+    }
+  ],
+  "runtime": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "R": "R version 4.4.3 (2025-02-28 ucrt)",
+    "R_packages": [
+      {
+        "package": "DESeq2",
+        "loadable": true,
+        "version": "1.46.0"
+      },
+      {
+        "package": "edgeR",
+        "loadable": true,
+        "version": "4.4.2"
+      },
+      {
+        "package": "limma",
+        "loadable": true,
+        "version": "3.62.2"
+      },
+      {
+        "package": "jsonlite",
+        "loadable": true,
+        "version": "2.0.0"
+      },
+      {
+        "package": "metafor",
+        "loadable": true,
+        "version": "4.8.0"
+      }
+    ]
+  },
+  "entry_script_sha256": "cb95c7700728e1663e3bf8dba20fbd7309e1d9384011b13ce3d36a0d508b1970",
+  "table_comparison": [
+    {
+      "file": "S1_original_D_to_H.csv",
+      "original_rows": 4,
+      "portable_rows": 4,
+      "original_sha256": "6b9b11d6ff22236747014aee808f6d0b8676a05ebcdee0254ddd781a85fabe34",
+      "portable_sha256": "6b9b11d6ff22236747014aee808f6d0b8676a05ebcdee0254ddd781a85fabe34",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S2a_strict_reference_effects.csv",
+      "original_rows": 4,
+      "portable_rows": 4,
+      "original_sha256": "56a301f230b32ce40cfec11499e7ebd32af0c3fbb55795f674bd23dab043ea6b",
+      "portable_sha256": "56a301f230b32ce40cfec11499e7ebd32af0c3fbb55795f674bd23dab043ea6b",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S2b_strict_reference_exclusions.csv",
+      "original_rows": 79,
+      "portable_rows": 79,
+      "original_sha256": "97f0ee47721c2b80b5dbe7b5803e2bc670abca2690ed0cdf8c15c9394a3db26f",
+      "portable_sha256": "97f0ee47721c2b80b5dbe7b5803e2bc670abca2690ed0cdf8c15c9394a3db26f",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S2c_retained_original_scores.csv",
+      "original_rows": 55,
+      "portable_rows": 55,
+      "original_sha256": "b951123212e2fef852c56e7b41f52e355b8b44ca8c503246dd75cac2dc5d5a36",
+      "portable_sha256": "b951123212e2fef852c56e7b41f52e355b8b44ca8c503246dd75cac2dc5d5a36",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S2d_age_distributions.csv",
+      "original_rows": 12,
+      "portable_rows": 12,
+      "original_sha256": "f1570a75ae4e8fbfa785ac5a32d7d060522df63b51dd46eab477d103f5919a61",
+      "portable_sha256": "f1570a75ae4e8fbfa785ac5a32d7d060522df63b51dd46eab477d103f5919a61",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S3_all_meta_estimates.csv",
+      "original_rows": 5,
+      "portable_rows": 5,
+      "original_sha256": "25b8e79907f45476323599d4274f792564187f94890d955792ca4b352dcefccf",
+      "portable_sha256": "25b8e79907f45476323599d4274f792564187f94890d955792ca4b352dcefccf",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S4_leave_one_cohort_out.csv",
+      "original_rows": 3,
+      "portable_rows": 3,
+      "original_sha256": "daef4054ad4de7b3f875b6f4f988597f698b7972ca7e4e51aea82aa17cbef5a8",
+      "portable_sha256": "daef4054ad4de7b3f875b6f4f988597f698b7972ca7e4e51aea82aa17cbef5a8",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S5_fixed_signature_200.csv",
+      "original_rows": 200,
+      "portable_rows": 200,
+      "original_sha256": "329c86675e75f441a8de57a4681d0b931092e692a2e1d2391af93a261527d14e",
+      "portable_sha256": "329c86675e75f441a8de57a4681d0b931092e692a2e1d2391af93a261527d14e",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S6a_signature_coverage.csv",
+      "original_rows": 4,
+      "portable_rows": 4,
+      "original_sha256": "08bf67bb18d98237baa138eafe0fa7269650bfc5241014c5a8cc5e4078f774c6",
+      "portable_sha256": "08bf67bb18d98237baa138eafe0fa7269650bfc5241014c5a8cc5e4078f774c6",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S6b_signature_member_availability.csv",
+      "original_rows": 800,
+      "portable_rows": 800,
+      "original_sha256": "bbd09fb5e35bc926015333db5f8f38a173375fee56cc27cbf29a158e17c2ce2c",
+      "portable_sha256": "bbd09fb5e35bc926015333db5f8f38a173375fee56cc27cbf29a158e17c2ce2c",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S6c_module_coverage.csv",
+      "original_rows": 54,
+      "portable_rows": 54,
+      "original_sha256": "6f6de57f63deec1f34a412b83eb42d623ca98958243c1e73b35cce1ca0dbab4e",
+      "portable_sha256": "6f6de57f63deec1f34a412b83eb42d623ca98958243c1e73b35cce1ca0dbab4e",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S6d_direction_stability.csv",
+      "original_rows": 9,
+      "portable_rows": 9,
+      "original_sha256": "e6d857fe7e3dfb91a9ac9b34d8b6a44dde17c84eead2dc3f3d5c32f5e6d2f373",
+      "portable_sha256": "e6d857fe7e3dfb91a9ac9b34d8b6a44dde17c84eead2dc3f3d5c32f5e6d2f373",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S6e_module_definitions.csv",
+      "original_rows": 9,
+      "portable_rows": 9,
+      "original_sha256": "732f65af95ff758fa7303a30f0f517671245b74bf301b20dba8a8ff435f46c26",
+      "portable_sha256": "732f65af95ff758fa7303a30f0f517671245b74bf301b20dba8a8ff435f46c26",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S6f_module_members.csv",
+      "original_rows": 1464,
+      "portable_rows": 1464,
+      "original_sha256": "bc2a98cd6f368de1d7d6138e7a0f1057389955b60306203ed93c25f0e2d59cde",
+      "portable_sha256": "bc2a98cd6f368de1d7d6138e7a0f1057389955b60306203ed93c25f0e2d59cde",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S6g_discovery_weights.csv",
+      "original_rows": 9,
+      "portable_rows": 9,
+      "original_sha256": "2a73dfa06d792aee86faaa81029dc1365ce4fd764d23c558593bc2d85c2e657f",
+      "portable_sha256": "2a73dfa06d792aee86faaa81029dc1365ce4fd764d23c558593bc2d85c2e657f",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S7a_human_program_transfer.csv",
+      "original_rows": 6,
+      "portable_rows": 6,
+      "original_sha256": "9f03044f76c6bcaaa31f82f57ad7760f86d2abc9f6ec912478f630f27b4b3790",
+      "portable_sha256": "9f03044f76c6bcaaa31f82f57ad7760f86d2abc9f6ec912478f630f27b4b3790",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S7b_private_candidate_panel.csv",
+      "original_rows": 9,
+      "portable_rows": 9,
+      "original_sha256": "7abb58c88d02d6dcaaf2ff4c5d3797eeff267eda41156a74e5e9f51b3df40176",
+      "portable_sha256": "7abb58c88d02d6dcaaf2ff4c5d3797eeff267eda41156a74e5e9f51b3df40176",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S7c_private_candidate_sensitivities.csv",
+      "original_rows": 9,
+      "portable_rows": 9,
+      "original_sha256": "a4e805f9c885c3254603d80a407162824e30dac58aa631038d94f07f5272364d",
+      "portable_sha256": "a4e805f9c885c3254603d80a407162824e30dac58aa631038d94f07f5272364d",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S7d_private_sample_QC.csv",
+      "original_rows": 6,
+      "portable_rows": 6,
+      "original_sha256": "7926f8b6c0f9f9d886f297906229a049788e145321a92d445656ac6d94659320",
+      "portable_sha256": "7926f8b6c0f9f9d886f297906229a049788e145321a92d445656ac6d94659320",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S7e_private_sample_metadata.csv",
+      "original_rows": 6,
+      "portable_rows": 6,
+      "original_sha256": "068f1048847e698bb16269fe66af55bcc0502d430cb91d4f268194f5f22ba037",
+      "portable_sha256": "068f1048847e698bb16269fe66af55bcc0502d430cb91d4f268194f5f22ba037",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S7f_camera_global54.csv",
+      "original_rows": 54,
+      "portable_rows": 54,
+      "original_sha256": "51cfcbddbb9396f2063fa045c8ad44621f2ce71f8186066e3e92f9342ecaf6f7",
+      "portable_sha256": "51cfcbddbb9396f2063fa045c8ad44621f2ce71f8186066e3e92f9342ecaf6f7",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S7g_mroast_global54.csv",
+      "original_rows": 54,
+      "portable_rows": 54,
+      "original_sha256": "91cfa1d60dcca3a1450dabceeae55fc973c461f872bb606ac7b65d8cad66528d",
+      "portable_sha256": "91cfa1d60dcca3a1450dabceeae55fc973c461f872bb606ac7b65d8cad66528d",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S7h_module_score_effects_global54.csv",
+      "original_rows": 51,
+      "portable_rows": 51,
+      "original_sha256": "05db581c7b4d834ee0891ff9e0062b2d8435a2581cb04a5c2b1d567202e838ec",
+      "portable_sha256": "05db581c7b4d834ee0891ff9e0062b2d8435a2581cb04a5c2b1d567202e838ec",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S7i_analysis_roles.csv",
+      "original_rows": 6,
+      "portable_rows": 6,
+      "original_sha256": "c24873a4d8cfabb67b2265534e7997c3bd428cfb8e6bdfe12a1cb53aa97d3e97",
+      "portable_sha256": "c24873a4d8cfabb67b2265534e7997c3bd428cfb8e6bdfe12a1cb53aa97d3e97",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S7j_exposure_timeline.csv",
+      "original_rows": 5,
+      "portable_rows": 5,
+      "original_sha256": "0b2e499d3783e3f4b9b06d3586eb4f6a058f7b7a2ae79c678045519791587da2",
+      "portable_sha256": "0b2e499d3783e3f4b9b06d3586eb4f6a058f7b7a2ae79c678045519791587da2",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S7k_QC_source_provenance.csv",
+      "original_rows": 4,
+      "portable_rows": 4,
+      "original_sha256": "b4ef1754f7de708711554890708f19712125b7707165d57c3486380efc345775",
+      "portable_sha256": "b4ef1754f7de708711554890708f19712125b7707165d57c3486380efc345775",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S7l_technical_limitations.csv",
+      "original_rows": 7,
+      "portable_rows": 7,
+      "original_sha256": "c87125f677612f9ea439c8ae0d94300fad2757cdfc344e1b8a6866bca02a3f04",
+      "portable_sha256": "c87125f677612f9ea439c8ae0d94300fad2757cdfc344e1b8a6866bca02a3f04",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S7m_private_six_sample_vendor_qc.csv",
+      "original_rows": 6,
+      "portable_rows": 6,
+      "original_sha256": "7bb16d866b32f9f6b6a301d6b8f6543a183ac2c90bf534d94cae7cf839bf147f",
+      "portable_sha256": "7bb16d866b32f9f6b6a301d6b8f6543a183ac2c90bf534d94cae7cf839bf147f",
+      "byte_equal": true,
+      "values_match": true
+    },
+    {
+      "file": "S7n_private_six_sample_vendor_mapping.csv",
+      "original_rows": 6,
+      "portable_rows": 6,
+      "original_sha256": "5b63b395f08224a9ba3fd7d9edb2ebc56154db6edae165f4200c99337a545d74",
+      "portable_sha256": "5b63b395f08224a9ba3fd7d9edb2ebc56154db6edae165f4200c99337a545d74",
+      "byte_equal": true,
+      "values_match": true
+    }
+  ],
+  "key_effects": {
+    "original_effects": [
+      {
+        "cohort": "HSS",
+        "beta": "0.9152103416169768",
+        "CI_low": "-0.1221413021497755",
+        "CI_high": "1.952561985383729",
+        "FDR_4": "0.1640607519294677",
+        "N_case": "4",
+        "N_reference": "36"
+      },
+      {
+        "cohort": "JSS",
+        "beta": "0.4767227458907348",
+        "CI_low": "-0.2966854901837812",
+        "CI_high": "1.2501309819652509",
+        "FDR_4": "0.2924374480587444",
+        "N_case": "9",
+        "N_reference": "30"
+      },
+      {
+        "cohort": "SSS",
+        "beta": "0.2628012692825695",
+        "CI_low": "-0.4142193622001248",
+        "CI_high": "0.9398219007652638",
+        "FDR_4": "0.4362870671643434",
+        "N_case": "19",
+        "N_reference": "20"
+      },
+      {
+        "cohort": "PEREZ",
+        "beta": "0.556673752423626",
+        "CI_low": "-0.0042686804083171",
+        "CI_high": "1.1176161852555693",
+        "FDR_4": "0.1640607519294677",
+        "N_case": "24",
+        "N_reference": "29"
+      }
+    ],
+    "strict_effects": [
+      {
+        "cohort": "HSS",
+        "status": "EVALUATED",
+        "beta": "0.9253450589277148",
+        "CI_low": "-0.1855192161981095",
+        "CI_high": "2.0362093340535394",
+        "FDR_strict_2": "0.0991380911859399",
+        "N_case": "4.0",
+        "N_reference": "28.0"
+      },
+      {
+        "cohort": "JSS",
+        "status": "EVALUATED",
+        "beta": "0.8256815322356308",
+        "CI_low": "-0.1038876531188816",
+        "CI_high": "1.755250717590143",
+        "FDR_strict_2": "0.0991380911859399",
+        "N_case": "9.0",
+        "N_reference": "14.0"
+      },
+      {
+        "cohort": "SSS",
+        "status": "NOT_EVALUABLE",
+        "beta": "",
+        "CI_low": "",
+        "CI_high": "",
+        "FDR_strict_2": "",
+        "N_case": "",
+        "N_reference": ""
+      },
+      {
+        "cohort": "PEREZ",
+        "status": "NOT_EVALUABLE",
+        "beta": "",
+        "CI_low": "",
+        "CI_high": "",
+        "FDR_strict_2": "",
+        "N_case": "",
+        "N_reference": ""
+      }
+    ],
+    "focal_HK": [
+      {
+        "scope": "THREE_SARCOPENIA_COHORTS_FOCAL_EXPLORATORY",
+        "cohorts": "HSS;JSS;SSS",
+        "method": "REML",
+        "test": "adhoc",
+        "beta": "0.464173508599025",
+        "CI_low": "-0.50608405717422",
+        "CI_high": "1.43443107437227",
+        "PValue": "0.175783165724722"
+      }
+    ],
+    "signature_coverage": [
+      {
+        "cohort": "HSS",
+        "mapped": "187",
+        "frozen": "200"
+      },
+      {
+        "cohort": "JSS",
+        "mapped": "183",
+        "frozen": "200"
+      },
+      {
+        "cohort": "SSS",
+        "mapped": "184",
+        "frozen": "200"
+      },
+      {
+        "cohort": "PEREZ",
+        "mapped": "117",
+        "frozen": "200"
+      }
+    ],
+    "direction_stability": [
+      {
+        "module": "M01",
+        "n_valid": "2000",
+        "flip_sign_fraction": "0.062",
+        "bootstrap_seed": "20260921"
+      },
+      {
+        "module": "M02",
+        "n_valid": "2000",
+        "flip_sign_fraction": "0.4505",
+        "bootstrap_seed": "20260921"
+      },
+      {
+        "module": "M03",
+        "n_valid": "2000",
+        "flip_sign_fraction": "0.3299999999999999",
+        "bootstrap_seed": "20260921"
+      },
+      {
+        "module": "M04",
+        "n_valid": "2000",
+        "flip_sign_fraction": "0.0224999999999999",
+        "bootstrap_seed": "20260921"
+      },
+      {
+        "module": "M05",
+        "n_valid": "2000",
+        "flip_sign_fraction": "0.2815",
+        "bootstrap_seed": "20260921"
+      },
+      {
+        "module": "M06",
+        "n_valid": "2000",
+        "flip_sign_fraction": "0.1654999999999999",
+        "bootstrap_seed": "20260921"
+      },
+      {
+        "module": "C01",
+        "n_valid": "2000",
+        "flip_sign_fraction": "0.0859999999999999",
+        "bootstrap_seed": "20260921"
+      },
+      {
+        "module": "C02",
+        "n_valid": "2000",
+        "flip_sign_fraction": "0.41",
+        "bootstrap_seed": "20260921"
+      },
+      {
+        "module": "C03",
+        "n_valid": "2000",
+        "flip_sign_fraction": "0.177",
+        "bootstrap_seed": "20260921"
+      }
+    ],
+    "human_module_transfer": [
+      {
+        "cohort": "HSS",
+        "beta": "0.7267573644182636",
+        "CI_low": "-0.3610512295059419",
+        "CI_high": "1.814565958342469",
+        "N": "40",
+        "independent_units": "40",
+        "n_modules": "9"
+      },
+      {
+        "cohort": "JSS",
+        "beta": "0.6935087055248506",
+        "CI_low": "-0.0620130926219438",
+        "CI_high": "1.4490305036716449",
+        "N": "39",
+        "independent_units": "39",
+        "n_modules": "9"
+      },
+      {
+        "cohort": "SSS",
+        "beta": "-0.1732830927140265",
+        "CI_low": "-0.8758771474373226",
+        "CI_high": "0.5293109620092695",
+        "N": "39",
+        "independent_units": "39",
+        "n_modules": "9"
+      },
+      {
+        "cohort": "PEREZ",
+        "beta": "0.4632611170338146",
+        "CI_low": "-0.1025743170846627",
+        "CI_high": "1.029096551152292",
+        "N": "53",
+        "independent_units": "53",
+        "n_modules": "7"
+      },
+      {
+        "cohort": "DEX",
+        "beta": "-0.9074425422822872",
+        "CI_low": "-3.106748712439338",
+        "CI_high": "1.2918636278747635",
+        "N": "6",
+        "independent_units": "6",
+        "n_modules": "8"
+      },
+      {
+        "cohort": "GSE14901",
+        "beta": "-0.9011593633827796",
+        "CI_low": "-1.4129542733473568",
+        "CI_high": "-0.3893644534182022",
+        "N": "48",
+        "independent_units": "24",
+        "n_modules": "9"
+      }
+    ],
+    "source_comparison": "All 29 rebuilt table files are byte-identical to the original Brief table files; key effects are parsed from those rebuilt files."
+  },
+  "scientific_execution_boundary": "brief refitted the original baseline/strict-reference/REML-HK methods; integration reconstructed fixed programs and existing associations. No new scientific analysis, private/public/external expression fit, vector bootstrap or 2,000-resample direction bootstrap was run in this portable validation.",
+  "private_data_boundary": "Only summary-level comparisons are recorded here; individual records and all local paths remain outside the code repository."
+}

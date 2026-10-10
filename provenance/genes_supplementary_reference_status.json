@@ -1,0 +1,361 @@
+{
+  "manuscript_file": "Genes_Brief_Report_English_MDPI_Authors_Updated.docx",
+  "manuscript_sha256": "916024716d79d64c2b77528d3f5f6186cdaa481d9bc19e628a5842c337b6e23b",
+  "manuscript_bytes": 568847,
+  "manuscript_reference_status": "USER_IDENTIFIED_GENES_DOCX_VERIFIED_AGAINST_EXISTING_29_TABLES",
+  "manuscript_version_selection": "User supplied exact file; not selected by modification time.",
+  "table_families": 7,
+  "table_csv_count": 29,
+  "supplementary_zip_sha256": "0d62075a2b0865f5ef07552881479ee1f8d6e599d8b1e42bac737fa06a88e35f",
+  "builder_sha256": "249123ac89557689c8a8d5cf942929c01a2c1d7cf2feb3e16e76efb90c4e10e0",
+  "numeric_and_structural_checks": 100,
+  "checks_passed": 100,
+  "supplement_references": [
+    {
+      "paragraph": 55,
+      "reference": "Supplementary Methods",
+      "status": "LOCATED_BRIEF_EN_CANDIDATE_NOT_EMBEDDED_IN_TABLE_ZIP",
+      "files": [
+        "SUPPLEMENTARY_METHODS_EN.md",
+        "SUPPLEMENTARY_METHODS_EN.docx"
+      ]
+    },
+    {
+      "paragraph": 62,
+      "reference": "Supplementary Tables (alternative summaries, LOCO, heterogeneity)",
+      "status": "MATCHED",
+      "groups": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "paragraph": 66,
+      "reference": "Supplementary Tables S3 and S4",
+      "status": "MATCHED",
+      "groups": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "paragraph": 72,
+      "reference": "Supplementary Table S7 (Atp2a2, S100a4)",
+      "status": "MATCHED",
+      "files": [
+        "S7b_private_candidate_panel.csv",
+        "S7c_private_candidate_sensitivities.csv"
+      ]
+    },
+    {
+      "paragraph": 79,
+      "reference": "Supplementary Tables S1-S7",
+      "status": "MATCHED_FAMILY_DESCRIPTIONS_29_CSVS",
+      "groups": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    }
+  ],
+  "group_members": [
+    {
+      "group": "S1",
+      "csv_count": 1,
+      "files": [
+        {
+          "file": "S1_original_D_to_H.csv",
+          "title": "Original four DEX-to-human associations and unchanged BH4",
+          "rows": 4,
+          "sha256": "6b9b11d6ff22236747014aee808f6d0b8676a05ebcdee0254ddd781a85fabe34"
+        }
+      ]
+    },
+    {
+      "group": "S2",
+      "csv_count": 4,
+      "files": [
+        {
+          "file": "S2a_strict_reference_effects.csv",
+          "title": "Strict reference effects with BH2 and non-evaluable registry",
+          "rows": 4,
+          "sha256": "56a301f230b32ce40cfec11499e7ebd32af0c3fbb55795f674bd23dab043ea6b"
+        },
+        {
+          "file": "S2b_strict_reference_exclusions.csv",
+          "title": "Participant-level strict-reference decisions",
+          "rows": 79,
+          "sha256": "97f0ee47721c2b80b5dbe7b5803e2bc670abca2690ed0cdf8c15c9394a3db26f"
+        },
+        {
+          "file": "S2c_retained_original_scores.csv",
+          "title": "Retained scores and unchanged original score values",
+          "rows": 55,
+          "sha256": "b951123212e2fef852c56e7b41f52e355b8b44ca8c503246dd75cac2dc5d5a36"
+        },
+        {
+          "file": "S2d_age_distributions.csv",
+          "title": "Original and strict sample age distributions by group",
+          "rows": 12,
+          "sha256": "f1570a75ae4e8fbfa785ac5a32d7d060522df63b51dd46eab477d103f5919a61"
+        }
+      ]
+    },
+    {
+      "group": "S3",
+      "csv_count": 1,
+      "files": [
+        {
+          "file": "S3_all_meta_estimates.csv",
+          "title": "All fixed meta methods including mixed-phenotype illustration",
+          "rows": 5,
+          "sha256": "25b8e79907f45476323599d4274f792564187f94890d955792ca4b352dcefccf"
+        }
+      ]
+    },
+    {
+      "group": "S4",
+      "csv_count": 1,
+      "files": [
+        {
+          "file": "S4_leave_one_cohort_out.csv",
+          "title": "Three-cohort leave-one-cohort-out influence descriptions",
+          "rows": 3,
+          "sha256": "daef4054ad4de7b3f875b6f4f988597f698b7972ca7e4e51aea82aa17cbef5a8"
+        }
+      ]
+    },
+    {
+      "group": "S5",
+      "csv_count": 1,
+      "files": [
+        {
+          "file": "S5_fixed_signature_200.csv",
+          "title": "Complete frozen 200-gene signature and original weights",
+          "rows": 200,
+          "sha256": "329c86675e75f441a8de57a4681d0b931092e692a2e1d2391af93a261527d14e"
+        }
+      ]
+    },
+    {
+      "group": "S6",
+      "csv_count": 7,
+      "files": [
+        {
+          "file": "S6a_signature_coverage.csv",
+          "title": "Fixed signature coverage by cohort",
+          "rows": 4,
+          "sha256": "08bf67bb18d98237baa138eafe0fa7269650bfc5241014c5a8cc5e4078f774c6"
+        },
+        {
+          "file": "S6b_signature_member_availability.csv",
+          "title": "Per-gene availability of the fixed signature",
+          "rows": 800,
+          "sha256": "bbd09fb5e35bc926015333db5f8f38a173375fee56cc27cbf29a158e17c2ce2c"
+        },
+        {
+          "file": "S6c_module_coverage.csv",
+          "title": "All nine modules across six contrasts",
+          "rows": 54,
+          "sha256": "6f6de57f63deec1f34a412b83eb42d623ca98958243c1e73b35cce1ca0dbab4e"
+        },
+        {
+          "file": "S6d_direction_stability.csv",
+          "title": "All nine discovery direction diagnostics",
+          "rows": 9,
+          "sha256": "e6d857fe7e3dfb91a9ac9b34d8b6a44dde17c84eead2dc3f3d5c32f5e6d2f373"
+        },
+        {
+          "file": "S6e_module_definitions.csv",
+          "title": "Frozen module definitions and annotation versions",
+          "rows": 9,
+          "sha256": "732f65af95ff758fa7303a30f0f517671245b74bf301b20dba8a8ff435f46c26"
+        },
+        {
+          "file": "S6f_module_members.csv",
+          "title": "Full frozen human module members",
+          "rows": 1464,
+          "sha256": "bc2a98cd6f368de1d7d6138e7a0f1057389955b60306203ed93c25f0e2d59cde"
+        },
+        {
+          "file": "S6g_discovery_weights.csv",
+          "title": "Original inverse-variance discovery effects and frozen signs",
+          "rows": 9,
+          "sha256": "2a73dfa06d792aee86faaa81029dc1365ce4fd764d23c558593bc2d85c2e657f"
+        }
+      ]
+    },
+    {
+      "group": "S7",
+      "csv_count": 14,
+      "files": [
+        {
+          "file": "S7a_human_program_transfer.csv",
+          "title": "Unchanged human-derived composite effects including discovery labels",
+          "rows": 6,
+          "sha256": "9f03044f76c6bcaaa31f82f57ad7760f86d2abc9f6ec912478f630f27b4b3790"
+        },
+        {
+          "file": "S7b_private_candidate_panel.csv",
+          "title": "Unchanged private candidate reporting panel",
+          "rows": 9,
+          "sha256": "7abb58c88d02d6dcaaf2ff4c5d3797eeff267eda41156a74e5e9f51b3df40176"
+        },
+        {
+          "file": "S7c_private_candidate_sensitivities.csv",
+          "title": "Archived candidate sensitivity results",
+          "rows": 9,
+          "sha256": "a4e805f9c885c3254603d80a407162824e30dac58aa631038d94f07f5272364d"
+        },
+        {
+          "file": "S7d_private_sample_QC.csv",
+          "title": "Six-sample archived library and normalization summaries",
+          "rows": 6,
+          "sha256": "7926f8b6c0f9f9d886f297906229a049788e145321a92d445656ac6d94659320"
+        },
+        {
+          "file": "S7e_private_sample_metadata.csv",
+          "title": "Six-sample metadata and unresolved experimental fields",
+          "rows": 6,
+          "sha256": "068f1048847e698bb16269fe66af55bcc0502d430cb91d4f268194f5f22ba037"
+        },
+        {
+          "file": "S7f_camera_global54.csv",
+          "title": "camera competitive module tests with original BH54",
+          "rows": 54,
+          "sha256": "51cfcbddbb9396f2063fa045c8ad44621f2ce71f8186066e3e92f9342ecaf6f7"
+        },
+        {
+          "file": "S7g_mroast_global54.csv",
+          "title": "mroast sensitivity module tests with original BH54",
+          "rows": 54,
+          "sha256": "91cfa1d60dcca3a1450dabceeae55fc973c461f872bb606ac7b65d8cad66528d"
+        },
+        {
+          "file": "S7h_module_score_effects_global54.csv",
+          "title": "Module score group effects with original BH54",
+          "rows": 51,
+          "sha256": "05db581c7b4d834ee0891ff9e0062b2d8435a2581cb04a5c2b1d567202e838ec"
+        },
+        {
+          "file": "S7i_analysis_roles.csv",
+          "title": "Original priorities and current display roles",
+          "rows": 6,
+          "sha256": "c24873a4d8cfabb67b2265534e7997c3bd428cfb8e6bdfe12a1cb53aa97d3e97"
+        },
+        {
+          "file": "S7j_exposure_timeline.csv",
+          "title": "Analysis exposure and local lock sequence",
+          "rows": 5,
+          "sha256": "0b2e499d3783e3f4b9b06d3586eb4f6a058f7b7a2ae79c678045519791587da2"
+        },
+        {
+          "file": "S7k_QC_source_provenance.csv",
+          "title": "Supplier source identifiers and SHA256 without local paths",
+          "rows": 4,
+          "sha256": "b4ef1754f7de708711554890708f19712125b7707165d57c3486380efc345775"
+        },
+        {
+          "file": "S7l_technical_limitations.csv",
+          "title": "Bounded technical provenance and outstanding records",
+          "rows": 7,
+          "sha256": "c87125f677612f9ea439c8ae0d94300fad2757cdfc344e1b8a6866bca02a3f04"
+        },
+        {
+          "file": "S7m_private_six_sample_vendor_qc.csv",
+          "title": "Six-sample supplier sequencing QC",
+          "rows": 6,
+          "sha256": "7bb16d866b32f9f6b6a301d6b8f6543a183ac2c90bf534d94cae7cf839bf147f"
+        },
+        {
+          "file": "S7n_private_six_sample_vendor_mapping.csv",
+          "title": "Six-sample supplier mapping summaries",
+          "rows": 6,
+          "sha256": "5b63b395f08224a9ba3fd7d9edb2ebc56154db6edae165f4200c99337a545d74"
+        }
+      ]
+    }
+  ],
+  "public_human_accessions": [
+    "GSE111017",
+    "GSE167186",
+    "GSE14901"
+  ],
+  "private_experiment_accession": "GSE350219",
+  "private_experiment_accession_status": "MANUSCRIPT_REPORTED_DEPOSITED_CURRENTLY_PRIVATE_NOT_INDEPENDENTLY_VERIFIED",
+  "code_online_status": "MANUSCRIPT_TO_CONFIRM_FINAL_ONLINE_LOCATION",
+  "supplement_online_status": "MANUSCRIPT_TO_CONFIRM_FINAL_ONLINE_LOCATION",
+  "human_individual_csvs_not_for_repository": [
+    "S2b_strict_reference_exclusions.csv",
+    "S2c_retained_original_scores.csv"
+  ],
+  "findings": [
+    {
+      "id": "CULTURE_INDEPENDENCE_WORDING",
+      "paragraphs": [
+        52,
+        78
+      ],
+      "severity": "AUTHOR_TEXT_CORRECTION",
+      "finding": "Table note requests confirmation of independent cultures; discussion already states three independent biological replicates per group.",
+      "context": "User has confirmed three independent cultures per group in the active conversation. Historical S7l and Supplementary Methods preserve AUTHOR_CONFIRM because primary records were unavailable to their audit.",
+      "action": "Unify new manuscript wording based on author confirmation, and describe historical supplement limitations as dated status. Do not silently rewrite frozen scientific source tables."
+    },
+    {
+      "id": "PUBLIC_CODE_AND_SUPPLEMENT_LINKS_PENDING",
+      "paragraphs": [
+        79
+      ],
+      "severity": "SUBMISSION_STATUS",
+      "finding": "Final online locations remain TO CONFIRM; paragraph says code, matrices, accessions and reviewer links will be supplied before submission.",
+      "action": "Repository readiness is not proof of online publication; add actual final URLs only when available and authorized."
+    },
+    {
+      "id": "GEO_REPORTED_PRIVATE",
+      "paragraphs": [
+        84
+      ],
+      "severity": "STATUS_BOUNDARY",
+      "finding": "The manuscript reports GSE350219 as deposited, currently private, with reviewer access upon request and public release upon publication.",
+      "action": "Record as manuscript-reported private accession. This local audit does not verify deposit acceptance, record contents or reviewer access; no private access tokens were collected."
+    },
+    {
+      "id": "HISTORICAL_DEPOSITION_STATUS_STALE",
+      "paragraphs": [
+        79,
+        84
+      ],
+      "severity": "VERSION_DIFFERENCE",
+      "finding": "S7l and archived Supplementary Methods say deposition AUTHOR_CONFIRM; the later Genes manuscript supplies GSE350219.",
+      "action": "Use a dated provenance/status note for the later author-provided accession. Preserve archived tables and do not call the source supplement current on this point."
+    },
+    {
+      "id": "PAIRED_OBSERVATIONS_WORDING",
+      "paragraphs": [
+        52
+      ],
+      "severity": "CLARITY",
+      "finding": "The note says 24 paired baseline and follow-up measurements; S7a contains 24 independent participants and 48 total observations.",
+      "action": "Prefer 24 participants with paired baseline/follow-up samples (48 observations), to eliminate ambiguity."
+    },
+    {
+      "id": "CI_REFERENCE_DISTRIBUTION",
+      "paragraphs": [
+        62,
+        66
+      ],
+      "severity": "CLARITY",
+      "finding": "The blanket sentence describes 95% t intervals, but the explicitly reported EE sensitivity uses a normal reference (test=z). Numerical EE limits match S3.",
+      "action": "Clarify that t intervals apply to cohort and HK models and normal-reference intervals to EE sensitivity if revising Methods."
+    }
+  ],
+  "scope_limitations": [
+    "Visible DOCX body/table text only; no visual figure-pixel audit or model refit.",
+    "Local evidence only: public access, GEO curation and actual deposited sequence content were not verified.",
+    "Row-level human content and private local paths are excluded from this portable status JSON."
+  ]
+}

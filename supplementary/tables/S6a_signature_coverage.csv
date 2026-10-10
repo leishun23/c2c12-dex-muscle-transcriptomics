@@ -1,0 +1,5 @@
+cohort,program,mapped,frozen,coverage,missing,status,minimum_mapped,source,weight_renormalization
+HSS,D_to_H_fixed200,187,200,0.935,13,EVALUABLE,100,frozen_signature_and_archived_symbol_rows_selected,original_available_gene_absolute_weight_sum
+JSS,D_to_H_fixed200,183,200,0.915,17,EVALUABLE,100,frozen_signature_and_archived_symbol_rows_selected,original_available_gene_absolute_weight_sum
+SSS,D_to_H_fixed200,184,200,0.92,16,EVALUABLE,100,frozen_signature_and_archived_symbol_rows_selected,original_available_gene_absolute_weight_sum
+PEREZ,D_to_H_fixed200,117,200,0.585,83,EVALUABLE,100,frozen_signature_and_archived_symbol_rows_selected,original_available_gene_absolute_weight_sum

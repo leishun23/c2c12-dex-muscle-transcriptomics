@@ -1,0 +1,133 @@
+{
+  "audit_utc": "2026-10-10T18:10:49.730012+00:00",
+  "artifact": "supplementary/Supplementary_Methods_EN.md",
+  "source_basename": "SUPPLEMENTARY_METHODS_EN.md",
+  "source_role": "Historical completed BRIEF_RUN supplementary English methods; unchanged source copy",
+  "sha256": "e94f0d6877fae42af15303142e61f12574cc1d09c4a7acde55d3dd5541a08a97",
+  "bytes": 16186,
+  "exact_byte_copy": true,
+  "source_hash_unchanged": true,
+  "genes_manuscript_file": "Genes_Brief_Report_English_MDPI_Authors_Updated.docx",
+  "genes_manuscript_sha256": "916024716d79d64c2b77528d3f5f6186cdaa481d9bc19e628a5842c337b6e23b",
+  "genes_reference_paragraph": 55,
+  "genes_reference_status": "SUPPLEMENTARY_METHODS_REFERENCE_HAS_COMPATIBLE_HISTORICAL_ENGLISH_METHODS_SOURCE",
+  "privacy_scan": {
+    "windows_absolute_path": 0,
+    "windows_unc_path": 0,
+    "private_unix_path": 0,
+    "email_address": 0,
+    "credential_assignment": 0,
+    "github_pat": 0,
+    "private_key_block": 0,
+    "individual_GEO_sample_id": 0
+  },
+  "manual_full_text_review": "No private paths, credentials, contact information or participant-level records found. Aggregate cohort counts, public study accessions and six cell-sample labels remain as methodological content.",
+  "scientific_claim_anchor_checks": [
+    {
+      "claim": "dose_time",
+      "methods_anchor": "75 μM for 24 h",
+      "genes_anchor": "75 μM for 24 h",
+      "passed": true
+    },
+    {
+      "claim": "count_estimates",
+      "methods_anchor": "rounded estimated counts",
+      "genes_anchor": "estimated counts were rounded",
+      "passed": true
+    },
+    {
+      "claim": "DESeq2",
+      "methods_anchor": "DESeq2",
+      "genes_anchor": "DESeq2",
+      "passed": true
+    },
+    {
+      "claim": "edgeR_sensitivity",
+      "methods_anchor": "edgeR quasi-likelihood",
+      "genes_anchor": "edgeR quasi-likelihood",
+      "passed": true
+    },
+    {
+      "claim": "one_to_one_orthology",
+      "methods_anchor": "one-to-one mouse–human orthology",
+      "genes_anchor": "one-to-one mouse–human orthologs",
+      "passed": true
+    },
+    {
+      "claim": "top200_Wald",
+      "methods_anchor": "exactly 200 genes",
+      "genes_anchor": "top 200 by the absolute Wald statistic",
+      "passed": true
+    },
+    {
+      "claim": "stable_tie_break",
+      "methods_anchor": "stable identifier tie break",
+      "genes_anchor": "ties resolved using stable gene identifiers",
+      "passed": true
+    },
+    {
+      "claim": "effective_lengths_unavailable",
+      "methods_anchor": "effective lengths",
+      "genes_anchor": "sample-specific effective lengths were not available",
+      "passed": true
+    },
+    {
+      "claim": "rank_percentile",
+      "methods_anchor": "(rank_gi − 0.5)/G",
+      "genes_anchor": "(rank − 0.5)/G",
+      "passed": true
+    },
+    {
+      "claim": "minimum100",
+      "methods_anchor": "At least 100 of 200",
+      "genes_anchor": "at least 100 of the 200",
+      "passed": true
+    },
+    {
+      "claim": "strict_keeps_z",
+      "methods_anchor": "Scores were not restandardized",
+      "genes_anchor": "original z-scores",
+      "passed": true
+    },
+    {
+      "claim": "paired_disuse",
+      "methods_anchor": "analysis blocks on subject",
+      "genes_anchor": "participant-paired model",
+      "passed": true
+    },
+    {
+      "claim": "BH",
+      "methods_anchor": "BH over exactly four tests",
+      "genes_anchor": "Benjamini–Hochberg procedure",
+      "passed": true
+    },
+    {
+      "claim": "modified_HK",
+      "methods_anchor": "safeguarded Hartung–Knapp",
+      "genes_anchor": "modified Hartung–Knapp",
+      "passed": true
+    },
+    {
+      "claim": "bootstrap2000",
+      "methods_anchor": "2,000 bootstrap iterations",
+      "genes_anchor": "2,000 stratified bootstrap resamples",
+      "passed": true
+    },
+    {
+      "claim": "module_weights",
+      "methods_anchor": "equal-magnitude weight",
+      "genes_anchor": "equally weighted module score",
+      "passed": true
+    }
+  ],
+  "consistency_notes": [
+    "The reference is a generic Supplementary Methods pointer, not a literal quotation or filename/hash declaration. Statistical methods are compatible; exact identity as a newly revised Genes-specific supplement is not established by this generic reference alone.",
+    "The source remains historical and explicitly marks laboratory independence, deposition and author approvals as AUTHOR_CONFIRM. Genes p78 states independent replicates and p84 reports private GSE350219. These are later manuscript/author statements, not edits to this source.",
+    "The source +/-1/200 weights and Genes +/-1 signed average are algebraically equivalent under available absolute-weight normalization.",
+    "The source clarifies normal-reference EE sensitivity versus t intervals in cohort/HK models.",
+    "This copy does not certify public repository availability, GEO acceptance or reviewer access; no scientific fitting or table rebuilding occurred.",
+    "This methods file is separate from the table ZIP, which contains 29 table CSVs, an index and a manifest."
+  ],
+  "source_files_modified": 0,
+  "scientific_models_run": 0
+}

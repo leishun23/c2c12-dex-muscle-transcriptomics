@@ -1,0 +1,7 @@
+Sample,total_reads,avg_input_read_length,uniquely_mapped,uniquely_mapped_percent,multimapped,multimapped_percent,multimapped_toomany,multimapped_toomany_percent,unmapped_mismatches_percent,unmapped_tooshort_percent,unmapped_other_percent,unmapped_mismatches,unmapped_tooshort,unmapped_other
+DEX1,23053393.0,297.0,21097023.0,91.51,904046.0,3.92,7970.0,0.03,0.0,4.43,0.1,0,1021300,23054
+DEX2,21351739.0,297.0,19683601.0,92.19,838841.0,3.93,7169.0,0.03,0.0,3.75,0.1,0,800774,21354
+DEX3,33609914.0,297.0,30847461.0,91.78,1352769.0,4.02,12610.0,0.04,0.0,4.06,0.1,0,1363490,33584
+V1,21982207.0,297.0,20382727.0,92.72,854584.0,3.89,9167.0,0.04,0.0,3.27,0.07,0,720310,15419
+V2,23095890.0,297.0,21572801.0,93.41,883559.0,3.83,7738.0,0.03,0.0,2.66,0.07,0,615592,16200
+V3,21194879.0,297.0,19640401.0,92.67,811100.0,3.83,8217.0,0.04,0.0,3.4,0.07,0,720331,14830

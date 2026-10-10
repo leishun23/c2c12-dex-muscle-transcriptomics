@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "completed_utc": "2026-10-10T18:12:59.069295+00:00",
+  "comparison_summaries": {
+    "BRIEF_VALIDATION_SUMMARY": {
+      "status": "PASS",
+      "numeric_structure_checks": 78,
+      "source_and_mirror_hash_checks": 28,
+      "max_numeric_abs_delta": 0,
+      "failed": [],
+      "interpretation": "Original scripts, exact frozen inputs, original Python/R analysis versions; derived statistical outputs compared without modifying source"
+    },
+    "INTEGRATION_NUMERIC_SUMMARY": {
+      "status": "PASS",
+      "checks": 364,
+      "files": 18,
+      "max_abs_delta": 4.996003610813204e-16,
+      "tolerance": {
+        "rtol": 1e-10,
+        "atol": 1e-11
+      },
+      "failed": []
+    },
+    "EXPRESSION_NUMERIC_SUMMARY": {
+      "status": "PASS",
+      "checks": 1510,
+      "files": 97,
+      "max_abs_delta": 0,
+      "tolerance": {
+        "rtol": 1e-10,
+        "atol": 1e-11
+      },
+      "failed": []
+    },
+    "EXPRESSION_INTEGRATION_NUMERIC_SUMMARY": {
+      "status": "PASS",
+      "checks": 353,
+      "files": 17,
+      "max_abs_delta": 0,
+      "tolerance": {
+        "rtol": 1e-10,
+        "atol": 1e-11
+      },
+      "failed": []
+    },
+    "STATISTICAL_TAIL_NUMERIC_SUMMARY": {
+      "status": "PASS",
+      "checks": 43,
+      "files": 4,
+      "max_abs_delta": 0,
+      "tolerance": {
+        "rtol": 1e-10,
+        "atol": 1e-11
+      },
+      "failed": []
+    }
+  },
+  "original_and_input_integrity_checks": 571,
+  "integrity_failed": [],
+  "reference_rebuild_checks": 666,
+  "reference_rebuild_passed": 666,
+  "reference_bootstrap_valid": 2000,
+  "expression_to_final_results": {
+    "fresh_model_csv_files": 97,
+    "fresh_integration_csv_files": 17,
+    "fresh_tail_csv_files": 4,
+    "total_csv_files": 118,
+    "compared_structure_and_columns": 1906,
+    "max_abs_numeric_delta": 0
+  },
+  "scientific_code_changed": false,
+  "packages_installed_or_original_environment_modified": false,
+  "path_only_adaptations": [
+    "Brief INPUT_PROVENANCE.json source_root for isolated six-file source mirror",
+    "V3 parent config/paths.json private_compact_root for isolated legacy-comparison table"
+  ],
+  "scope_limits": [
+    "RNA-seq starts from archived estimated/count matrices, not FASTQ alignment or quantification",
+    "GSE14901 starts from deposited MAS5, not raw CEL reprocessing",
+    "No recovery of effective-length offsets",
+    "No independent verification of experimental sample provenance",
+    "No new signature, module, threshold, sign, or weight discovery",
+    "No regeneration of frozen locks"
+  ]
+}

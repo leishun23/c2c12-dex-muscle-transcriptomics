@@ -1,0 +1,55 @@
+{
+  "lock_time_utc": "2026-09-21T10:11:18.266806+00:00",
+  "status": "LOCKED_AFTER_PRIVATE_PRIOR_RESULT_EXPOSURE_BEFORE_V3_REFITS",
+  "input_sha256": "90279b8c21fe4d60077a4472fcefd0cf2fe3d49d73df22881792706462e336de",
+  "private_input_branch": "C_LIMITED_EVIDENCE_LEGACY_GENE_ESTIMATED_COUNTS_NO_EFFECTIVE_LENGTH",
+  "count_origin": "Historical script extracts *_count separately from *_FPKM. Vendor original matrix not within allowlisted roots; quantifier claim STAR/Salmon remains prior-report evidence.",
+  "samples": [
+    "V1",
+    "V2",
+    "V3",
+    "DEX1",
+    "DEX2",
+    "DEX3"
+  ],
+  "contrast": "DEX-Control",
+  "design": "~group",
+  "pairing": "none",
+  "source_limitations": [
+    "sample-specific effective lengths and transcript quantification absent",
+    "reference version not verified",
+    "biological independence only reported in prior summary",
+    "batch and vehicle unknown"
+  ],
+  "primary": "DESeq2 rounded estimated counts legacy-consistency sensitivity, not repaired primary count inference",
+  "filter": "R round(count)>=10 in >=3 of six samples; 14292 expected only as verification, not forced",
+  "DESeq2": {
+    "test": "Wald",
+    "fitType": "parametric",
+    "alpha": 0.05,
+    "independentFiltering": true,
+    "pAdjustMethod": "BH",
+    "lfcShrink": "none",
+    "cooksCutoff": "default; no sample exclusion"
+  },
+  "alternative": "edgeR QL on fractional counts with TMM, same retained set, legacy QL mode (legacy=TRUE under edgeR>=4.0) to match prior model; no length offset",
+  "filter_sensitivity": "DESeq2 same settings on edgeR filterByExpr(fractional counts, design ~group) gene universe",
+  "leave_one_out": "six fixed retained-universe DESeq2 refits; all-gene direction sensitivity; not independent replication",
+  "candidate_panel": [
+    "Atp2a2",
+    "Atp2a1",
+    "S100a4",
+    "Fbxo32",
+    "Trim63",
+    "Fkbp5",
+    "Klf15",
+    "Ddit4",
+    "Gapdh"
+  ],
+  "ratio_analysis": "NOT_PLANNED",
+  "seed": 20260921,
+  "max_threads": 1,
+  "all_gene_NA_registry": true,
+  "public_new_results_seen": false,
+  "no_new_old_source_writes": true
+}

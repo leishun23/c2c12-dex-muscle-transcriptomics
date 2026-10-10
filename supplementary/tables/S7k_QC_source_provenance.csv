@@ -1,0 +1,5 @@
+source_id,file_name,bytes,sha256,evidence_scope
+vendor_source_1,NGS03132.html,10542981,3c40e1a20998ed5ef22c60a81d98f93858784f645f3c97cb13b97cc7ab79dcd8,Original supplier source preserved privately; no raw file included
+vendor_source_2,count_fpkm_matrix.tsv,47768097,e97df62a52346c6d1c5014d9a385359b6109caa77c56a62c67b4ade973b5b5d3,Original supplier source preserved privately; no raw file included
+vendor_source_3,qc.txt,959,9d4b7e47a360e02f531aa7b6b048c629cf7e3da9cd5b6b314ee459d4acdb041a,Original supplier source preserved privately; no raw file included
+vendor_source_4,mapped.txt,1133,0c903ca49836c5e12ebcd93222d85f8f567463753f5d742a098b6af3353b8bf8,Original supplier source preserved privately; no raw file included

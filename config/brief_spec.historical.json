@@ -1,0 +1,82 @@
+{
+  "project": "MUSCLE_BRIEF_FINAL",
+  "purpose": "bounded post-hoc supplement and manuscript drafting; no new discovery",
+  "target_journal": "Frontiers in Physiology",
+  "target_section": "Striated Muscle Physiology",
+  "article_type": "Brief Research Report",
+  "journal_requirements_verified_on": "2026-09-21",
+  "main_text_target_words": [
+    3200,
+    3700
+  ],
+  "main_text_limit_words": 4000,
+  "abstract_target_words": [
+    200,
+    250
+  ],
+  "abstract_single_paragraph": true,
+  "main_figures": 3,
+  "main_tables": 1,
+  "main_display_limit": 4,
+  "keyword_count": [
+    5,
+    8
+  ],
+  "frozen_signature_sha256": "c6e6ad7aaa7d640ad24c3ab85be3645745bb64a5f085997781875bb6711378fa",
+  "original_priority": "H_to_D primary; D_to_H secondary; do not relabel as prospectively primary",
+  "focal_paper_question": "Cross-context association of the fixed DEX-derived program; human-derived module transfer as secondary contrast and diagnostic, not a symmetric method comparison",
+  "primary_original_analysis": "all four original age-adjusted D_to_H estimates and original BH4, unchanged",
+  "added_meta": {
+    "status": "POST_HOC_EXPLORATORY",
+    "focal_cohorts": [
+      "HSS",
+      "JSS",
+      "SSS"
+    ],
+    "separate_phenotype_cohort": "PEREZ",
+    "main_estimator": "REML with safeguarded Hartung-Knapp, metafor test=adhoc",
+    "sensitivity_estimators": [
+      "REML test=knha",
+      "EE test=z"
+    ],
+    "leave_one_cohort_out": true,
+    "mixed_phenotype_all_four": "supplement-only illustrative sensitivity, not a shared clinical estimand",
+    "small_k_caveat": true,
+    "no_funnel_or_egger": true,
+    "no_cluster_robust_2_studies": true,
+    "standard_errors": "read exact SE column; never derive as CI width / 3.92"
+  },
+  "strict_reference": {
+    "status": "POST_HOC_SENSITIVITY",
+    "planned_cohorts": [
+      "HSS",
+      "JSS"
+    ],
+    "reference_rule": "original Reference AND low muscle mass==no AND low muscle strength and/or low physical performance==no",
+    "case_rule": "all original eligible Impaired unchanged",
+    "unknown_is_not_normal": true,
+    "freeze_existing_score_z": true,
+    "restandardize_subset": false,
+    "refit_formula": "program_score_z ~ group + centered age",
+    "BH_family_size": 2,
+    "SSS_PEREZ": "not evaluable for this exact rule unless matching original individual flags are already verifiably available; do not invent cutoffs"
+  },
+  "stability": {
+    "reuse_prior_diagnostic": true,
+    "bootstrap_n_if_missing": 2000,
+    "discovery_only": [
+      "HSS",
+      "JSS"
+    ],
+    "no_weight_revision": true
+  },
+  "no_new_datasets": true,
+  "no_new_signatures": true,
+  "no_new_networks": true,
+  "no_NHANES_rerun": true,
+  "no_new_wetlab_required_by_this_task": true,
+  "recover_quantification": "read-only inventory, no automatic resequencing/requantification or signature replacement",
+  "unavailable_author_facts": "mark AUTHOR_CONFIRM / AUTHOR_ACTION, continue full writing, never invent",
+  "external_actions_allowed": false,
+  "stop_after_deliverables": true
+}

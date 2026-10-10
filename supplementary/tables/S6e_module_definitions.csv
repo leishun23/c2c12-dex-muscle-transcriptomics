@@ -1,0 +1,10 @@
+module,GO_ID,name,concept,frozen_members,GO_release,annotation_timestamp,Ensembl_release,included_in_human_composite,minimum_mapped,minimum_fraction,maximum_frozen_size
+M01,GO:0070296,sarcoplasmic reticulum calcium ion transport,sarcoplasmic_reticulum_calcium_transport,12,2026-09-20,2026-07-28 10:08,116,True,10,0.5,500
+M02,GO:0006941,striated muscle contraction,striated_muscle_contraction,146,2026-09-20,2026-07-28 10:08,116,True,10,0.5,500
+M03,GO:0006119,oxidative phosphorylation,oxidative_phosphorylation,98,2026-09-20,2026-07-28 10:08,116,True,10,0.5,500
+M04,GO:0010498,proteasomal protein catabolic process,proteasomal_protein_catabolic_process,477,2026-09-20,2026-07-28 10:08,116,True,10,0.5,500
+M05,GO:0006914,autophagy,autophagy,239,2026-09-20,2026-07-28 10:08,116,True,10,0.5,500
+M06,GO:0030198,extracellular matrix organization,extracellular_matrix_organization,203,2026-09-20,2026-07-28 10:08,116,True,10,0.5,500
+C01,GO:0051384,response to glucocorticoid,response_to_glucocorticoid,117,2026-09-20,2026-07-28 10:08,116,True,10,0.5,500
+C02,GO:0034976,response to endoplasmic reticulum stress,response_to_endoplasmic_reticulum_stress,146,2026-09-20,2026-07-28 10:08,116,True,10,0.5,500
+C03,GO:0045445,myoblast differentiation,myoblast_differentiation,26,2026-09-20,2026-07-28 10:08,116,True,10,0.5,500

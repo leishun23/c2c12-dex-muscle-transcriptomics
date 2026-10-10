@@ -1,0 +1,288 @@
+[
+  {
+    "repository_file": "scripts/v3/checkpoint.py",
+    "source_label": "V3_RUN/scripts/checkpoint.py",
+    "original_sha256": "a86ac60a7d1455411cffe5da9c4aaf1aa0ebeb685b9874f4cac6dbec687f834b",
+    "repository_sha256": "c44520405aa2fe7d2b3f757356275dcb2a6c1d56a082196c7a71752aa7fcb950",
+    "path_adapted": true
+  },
+  {
+    "repository_file": "scripts/v3/annotation_build.py",
+    "source_label": "V3_RUN/scripts/annotation_build.py",
+    "original_sha256": "9c1f59fbe4fd6c883a44fa95b2fc8082a5b62573bc80d1185cd1eb16c7556d80",
+    "repository_sha256": "31ffd8a70f093e680b05821346543936f6588a9ffc23288aa78b3a79e4171fd0",
+    "path_adapted": true
+  },
+  {
+    "repository_file": "scripts/v3/annotation_resolve_ids.py",
+    "source_label": "V3_RUN/scripts/annotation_resolve_ids.py",
+    "original_sha256": "01e72c5191467603ba16d52cd9da657baad52558800dc714bf4e5c2e6f2bbbfd",
+    "repository_sha256": "01e72c5191467603ba16d52cd9da657baad52558800dc714bf4e5c2e6f2bbbfd",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "scripts/v3/public_prepare_inputs.py",
+    "source_label": "V3_RUN/scripts/public_prepare_inputs.py",
+    "original_sha256": "b853fa8436d32fb6cc6d0e39e5b13fedfce46e3485defbb9d64d5b343cc5af22",
+    "repository_sha256": "fb53d99f0ab719b8c42d9d5127667367896aa22ac636e267bcc8d54ca44644bb",
+    "path_adapted": true
+  },
+  {
+    "repository_file": "scripts/v3/annotation_external_prepare.py",
+    "source_label": "V3_RUN/scripts/annotation_external_prepare.py",
+    "original_sha256": "cc5ce631a382263b25d1e5d52493ff8a20748c48867ea29c5134bbad6008a4f3",
+    "repository_sha256": "1ff46e3ea8c5bceb98bb9f74724b0eb04b79608fd6c40b44ae7dd44fc1c2c081",
+    "path_adapted": true
+  },
+  {
+    "repository_file": "scripts/v3/annotation_external_audit.py",
+    "source_label": "V3_RUN/scripts/annotation_external_audit.py",
+    "original_sha256": "6ce5bfb82ff61cab85d759d4d37d0469ad50fe484489a6326a2b15da228ff44c",
+    "repository_sha256": "6ce5bfb82ff61cab85d759d4d37d0469ad50fe484489a6326a2b15da228ff44c",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "scripts/v3/freeze_public_plan.py",
+    "source_label": "V3_RUN/scripts/freeze_public_plan.py",
+    "original_sha256": "b1ad43f16ab69c6d74d27dbcdc9abb6a2edccbc0a41eccd99af06b2bc514691e",
+    "repository_sha256": "915ce7faf5e184b3cde37275f39de8fb07d1f5b9a77dd3f470357efd01bb2d09",
+    "path_adapted": true
+  },
+  {
+    "repository_file": "scripts/v3/private_reanalysis.R",
+    "source_label": "V3_RUN/scripts/private_reanalysis.R",
+    "original_sha256": "d6caa88d8c111c64b202273fa2dcad602aaa49e17398cd36f302fdbaaae2c06f",
+    "repository_sha256": "d6caa88d8c111c64b202273fa2dcad602aaa49e17398cd36f302fdbaaae2c06f",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "scripts/v3/private_modules.R",
+    "source_label": "V3_RUN/scripts/private_modules.R",
+    "original_sha256": "27f058358b4bdba38285e57138e08daa06c93e582c471a7c8892c4325fa69910",
+    "repository_sha256": "27f058358b4bdba38285e57138e08daa06c93e582c471a7c8892c4325fa69910",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "scripts/v3/public_analyze.R",
+    "source_label": "V3_RUN/scripts/public_analyze.R",
+    "original_sha256": "1fdb9bcc09ef2f3aa8ffdd18279b279b4d530f742fc253598c5a055e61292863",
+    "repository_sha256": "1fdb9bcc09ef2f3aa8ffdd18279b279b4d530f742fc253598c5a055e61292863",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "scripts/v3/annotation_external_analyze.R",
+    "source_label": "V3_RUN/scripts/annotation_external_analyze.R",
+    "original_sha256": "e6663a3199f63248f55b53763a4f7e2a1ab18491763a8488a60e674262836fda",
+    "repository_sha256": "e6663a3199f63248f55b53763a4f7e2a1ab18491763a8488a60e674262836fda",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "scripts/v3/integrate_programs.py",
+    "source_label": "V3_RUN/scripts/integrate_programs.py",
+    "original_sha256": "8a2a13785b8e699e559ed0028563f4fabb74de04a486e0e42558aa0ea7cb0c41",
+    "repository_sha256": "c16a330a03304821da0b648a7565928420b403b0d3d0c39e06f83589b02e32c1",
+    "path_adapted": true
+  },
+  {
+    "repository_file": "scripts/v3/vector_uncertainty.py",
+    "source_label": "V3_RUN/scripts/vector_uncertainty.py",
+    "original_sha256": "ab5b6f33153ec80b45c07e659d24fdab33914c6f1d72e3b3f7422a1a978f6a95",
+    "repository_sha256": "a6464d1c120de890b1110aa8246ca2308497b18d2835ea5a70b992a75a904400",
+    "path_adapted": true
+  },
+  {
+    "repository_file": "scripts/v3/private_finalize.py",
+    "source_label": "V3_RUN/scripts/private_finalize.py",
+    "original_sha256": "91cd3ac26c9af4a7e6724583d83fbafbdbe71d9eb857c1c2f4e9f4744fa05b34",
+    "repository_sha256": "6a89af1f931bc61f5469fd1ebc63b43458493e3a590bdf03038457e275f2957c",
+    "path_adapted": true
+  },
+  {
+    "repository_file": "scripts/v3/human_meta.R",
+    "source_label": "V3_RUN/scripts/human_meta.R",
+    "original_sha256": "d12dc70b7b5d4903a2844464f5870906d87c1642e1f63670741c411a4631874c",
+    "repository_sha256": "d12dc70b7b5d4903a2844464f5870906d87c1642e1f63670741c411a4631874c",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "scripts/fit_cohort_sensitivities.py",
+    "source_label": "BRIEF/scripts/fit_cohort_sensitivities.py",
+    "original_sha256": "fc0e411f5d2d370f0f87d66ad5bc6733a9f1498a3f927ab6912a6045c3626dbc",
+    "repository_sha256": "5b802fe3d50f0bfb339c3092fa846d280c397a876edc6eea6e74cc51009894fc",
+    "path_adapted": true
+  },
+  {
+    "repository_file": "scripts/meta_brief.R",
+    "source_label": "BRIEF/scripts/meta_brief.R",
+    "original_sha256": "a635534356c9729bfdc1c1d87387d4558c8de45f1574bf505534c41bdb1bcfa5",
+    "repository_sha256": "a635534356c9729bfdc1c1d87387d4558c8de45f1574bf505534c41bdb1bcfa5",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "scripts/build_supplementary_tables.py",
+    "source_label": "BRIEF_RUN/analysis/build_supplementary_tables.py",
+    "original_sha256": "249123ac89557689c8a8d5cf942929c01a2c1d7cf2feb3e16e76efb90c4e10e0",
+    "repository_sha256": "1e14e6f3d7199e098e0c3c0383782951fe92c5301d13b267a86a45ea36464248",
+    "path_adapted": true
+  },
+  {
+    "repository_file": "scripts/audit_rebuild.py",
+    "source_label": "BRIEF/reference_audit/audit_rebuild.py",
+    "original_sha256": "a621ba7b57a1fc81fc91c3277be5ce7aef016525f17113aee775e9bac3cc3ebd",
+    "repository_sha256": "a621ba7b57a1fc81fc91c3277be5ce7aef016525f17113aee775e9bac3cc3ebd",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "scripts/historical/01_run_deseq2_control_vs_dex.R",
+    "source_label": "onlyDEX/scripts/01_run_deseq2_control_vs_dex.R",
+    "original_sha256": "f5d43881b48bf08a580c12342c20ffc925e09f028b5330aa7c3167db5586659e",
+    "repository_sha256": "8a01a15508330d3e87027492ebf7b3256b6b4fd3f7251fe31a948912308d8c55",
+    "path_adapted": true
+  },
+  {
+    "repository_file": "scripts/verify_supplements.py",
+    "source_label": "BRIEF_RUN/analysis/verify_supplements.py",
+    "original_sha256": "5f2691fb7765428fa6c1afbfc22a09be9e4a8caa420ebe5e09cd36a34b27bbbb",
+    "repository_sha256": "6a22dd0925a785bd2d883cd6a2a6a2dc5a9059f0b0a72614fc4a407de39fa5f9",
+    "path_adapted": true
+  },
+  {
+    "repository_file": "scripts/make_brief_figures.py",
+    "source_label": "BRIEF_RUN/analysis/make_brief_figures.py",
+    "original_sha256": "d68c210ee019f30b5e6cf179d4aa84d843c733b39c6579edfa4a2a45c341c244",
+    "repository_sha256": "2256671559d052961bc706802bc999f304adfeb88e9c8a8ca00f47ad9fb5322e",
+    "path_adapted": true
+  },
+  {
+    "repository_file": "scripts/finalize_private_evidence.py",
+    "source_label": "BRIEF_RUN/analysis/finalize_private_evidence.py",
+    "original_sha256": "e177f8324e7bf652a17fdc73046d49e95de7f96f6472a3c51a534f1905a65d7d",
+    "repository_sha256": "0d6478bbc798c6d2ff0349394735fa7b93d4b5fc93988258d809f516a0b385cd",
+    "path_adapted": true
+  },
+  {
+    "repository_file": "scripts/build_age_distributions.py",
+    "source_label": "BRIEF_RUN/analysis/write_statistical_handoff.py (age-distribution block only)",
+    "original_sha256": "d5a5dfd7137dcd0712ffc7359461315d60782ad9d32a43441dfac25f212153d7",
+    "repository_sha256": "2071fb458c19e3b2e83af709c6e219873c6cb1f2f48c0d212277ea03c0fd05bb",
+    "path_adapted": true,
+    "extracted_block": true,
+    "reason": "Separate real table generation from historical hard-coded execution narratives"
+  },
+  {
+    "repository_file": "config/frozen/DEX_SIGNATURE_200.csv",
+    "source_label": "V3_RUN/config/DEX_SIGNATURE_200.csv",
+    "original_sha256": "c6e6ad7aaa7d640ad24c3ab85be3645745bb64a5f085997781875bb6711378fa",
+    "repository_sha256": "c6e6ad7aaa7d640ad24c3ab85be3645745bb64a5f085997781875bb6711378fa",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "config/frozen/PUBLIC_ANALYSIS_LOCK.json",
+    "source_label": "V3_RUN/config/PUBLIC_ANALYSIS_LOCK.json",
+    "original_sha256": "3baf980058ec69763a6699bb160982ea1c65884fc3b7f0fa011ae1fe4289ea4a",
+    "repository_sha256": "3baf980058ec69763a6699bb160982ea1c65884fc3b7f0fa011ae1fe4289ea4a",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "config/frozen/PUBLIC_ANALYSIS_LOCK.sha256",
+    "source_label": "V3_RUN/config/PUBLIC_ANALYSIS_LOCK.sha256",
+    "original_sha256": "875667c5d882af2d7179eaa08d67e9604ee30254da5954c1082abf13560c513d",
+    "repository_sha256": "875667c5d882af2d7179eaa08d67e9604ee30254da5954c1082abf13560c513d",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "config/frozen/PRIVATE_DE_PLAN_LOCK.json",
+    "source_label": "V3_RUN/config/PRIVATE_DE_PLAN_LOCK.json",
+    "original_sha256": "c83a2ba6414f1504a360ac5df34e22f3219b2c2dfc302a918b5536a72532d996",
+    "repository_sha256": "c83a2ba6414f1504a360ac5df34e22f3219b2c2dfc302a918b5536a72532d996",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "config/frozen/PRIVATE_DE_PLAN_LOCK_SOURCE_ADDENDUM.json",
+    "source_label": "V3_RUN/config/PRIVATE_DE_PLAN_LOCK_SOURCE_ADDENDUM.json",
+    "original_sha256": "4103303d9acf6b03a7adbc76047fd6e67b39bb074d6386d327bf14e4e8e151b0",
+    "repository_sha256": "4103303d9acf6b03a7adbc76047fd6e67b39bb074d6386d327bf14e4e8e151b0",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "config/frozen/EXTERNAL_ANALYSIS_LOCK.json",
+    "source_label": "V3_RUN/config/EXTERNAL_ANALYSIS_LOCK.json",
+    "original_sha256": "bcb8609636f5096a6e2c42be8a74bfb6c4b5aa09b57ab8928d5f076bcdc60ff6",
+    "repository_sha256": "bcb8609636f5096a6e2c42be8a74bfb6c4b5aa09b57ab8928d5f076bcdc60ff6",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "config/frozen/modules_frozen.json",
+    "source_label": "V3_RUN/config/modules_frozen.json",
+    "original_sha256": "873105bdc81dcd4983c96391f280998bee8fe4da9ece3224560510ec14e7f8a2",
+    "repository_sha256": "873105bdc81dcd4983c96391f280998bee8fe4da9ece3224560510ec14e7f8a2",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "config/frozen/modules_human_symbols.gmt",
+    "source_label": "V3_RUN/config/modules_human_symbols.gmt",
+    "original_sha256": "352ed64c653b219ffaf26c8640c976d183c876f354af294dd03c269eaae0bcd9",
+    "repository_sha256": "352ed64c653b219ffaf26c8640c976d183c876f354af294dd03c269eaae0bcd9",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "config/frozen/modules_mouse_ensembl.gmt",
+    "source_label": "V3_RUN/config/modules_mouse_ensembl.gmt",
+    "original_sha256": "373551fe1fd446d848269b87d85f0496d455cb388cc7fc8622a11d569430dfeb",
+    "repository_sha256": "373551fe1fd446d848269b87d85f0496d455cb388cc7fc8622a11d569430dfeb",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "config/frozen/modules_human_ensembl.gmt",
+    "source_label": "V3_RUN/config/modules_human_ensembl.gmt",
+    "original_sha256": "cab137a32dab23850333637f6731648d31406c2cc56ebff8c6a5ad993f3a4820",
+    "repository_sha256": "cab137a32dab23850333637f6731648d31406c2cc56ebff8c6a5ad993f3a4820",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "config/frozen/modules_mouse_symbols.gmt",
+    "source_label": "V3_RUN/config/modules_mouse_symbols.gmt",
+    "original_sha256": "3394ac11cc5796d1dd1a39134f927b358416cf68bba01f39d0ca2ea09bd77cb0",
+    "repository_sha256": "3394ac11cc5796d1dd1a39134f927b358416cf68bba01f39d0ca2ea09bd77cb0",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "config/frozen/modules_membership.csv",
+    "source_label": "V3_RUN/config/modules_membership.csv",
+    "original_sha256": "25d278ee075af70cf34b8cf8c925c09a807439518231bae5552e7073d69443f3",
+    "repository_sha256": "25d278ee075af70cf34b8cf8c925c09a807439518231bae5552e7073d69443f3",
+    "path_adapted": false
+  },
+  {
+    "repository_file": "scripts/prepare_local_run.py",
+    "source_label": "ARCHIVE_TOOLING_20261011",
+    "original_sha256": null,
+    "repository_sha256": "5ffc7a6e9c1f7104e9e3f8c949deb9449ed46689b1711b962253051a0965d9a4",
+    "path_adapted": false,
+    "role": "Path/dependency/run validation tooling, no new statistical estimators"
+  },
+  {
+    "repository_file": "scripts/run_pipeline.py",
+    "source_label": "ARCHIVE_TOOLING_20261011",
+    "original_sha256": null,
+    "repository_sha256": "cb95c7700728e1663e3bf8dba20fbd7309e1d9384011b13ce3d36a0d508b1970",
+    "path_adapted": false,
+    "role": "Path/dependency/run validation tooling, no new statistical estimators"
+  },
+  {
+    "repository_file": "scripts/v3/muscle_paths.py",
+    "source_label": "ARCHIVE_TOOLING_20261011",
+    "original_sha256": null,
+    "repository_sha256": "28f19ee78eb784219a0653e5f91881350c1d59081dd47828eb030898da0f55df",
+    "path_adapted": false,
+    "role": "Path/dependency/run validation tooling, no new statistical estimators"
+  },
+  {
+    "repository_file": "scripts/validate_archive.py",
+    "source_label": "ARCHIVE_TOOLING_20261011",
+    "original_sha256": null,
+    "repository_sha256": "88aed58d08333854ebeeeeb004869268334c49bf8b15cb60d5107b78182cefba",
+    "path_adapted": false,
+    "role": "Path/dependency/run validation tooling, no new statistical estimators"
+  }
+]

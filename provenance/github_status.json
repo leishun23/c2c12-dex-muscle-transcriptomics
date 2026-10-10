@@ -1,0 +1,16 @@
+{
+  "verified_repository": "https://github.com/leishun23/c2c12-dex-muscle-transcriptomics",
+  "authenticated_owner": "leishun23",
+  "private": true,
+  "remote_size_kb": 0,
+  "created_at_utc": "2026-10-10T18:07:50Z",
+  "local_git_initialized": true,
+  "local_commits": 0,
+  "remote_code_uploaded": false,
+  "commit_sha": null,
+  "intended_tag": "v1.0.0",
+  "actual_tag_created": false,
+  "github_release_created": false,
+  "zenodo_doi": null,
+  "upload_gate": "User confirmation of reviewed file list, MIT license and Private-only scope is required before committing or pushing"
+}

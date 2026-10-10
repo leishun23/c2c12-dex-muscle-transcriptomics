@@ -1,0 +1,6 @@
+stage,recorded_utc,exposure,meaning
+PRIVATE_V3_LOCK,2026-09-21T10:11:18.266806+00:00,Private previous results already exposed,Local lock before V3 private refits; not preregistration
+PUBLIC_V3_LOCK,2026-09-21T10:24:14.146579+00:00,Private findings and published human results already known; new public associations not yet computed,Fixed modules and 200-gene weights before original new public association output
+PRIOR_DIRECTION_DIAGNOSTIC,2026-09-21; exact time not certified,V3 results already known,Post hoc HSS/JSS-only stability; no score replacement
+BRIEF_ADDENDUM_LOCK,2026-09-21T14:01:35.653978+00:00,V3 results and prior diagnostic already seen,POST_HOC_AFTER_V3_EXPOSURE_NOT_PREREGISTRATION; fixed before current new summaries
+CURRENT_SUPPLEMENT,2026-09-21; execution recorded after commands completed,Original results retained,Baseline reproduced; strict and fixed meta completed; diagnostic reused without rerun

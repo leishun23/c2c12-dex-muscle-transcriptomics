@@ -1,0 +1,7 @@
+analysis,original_priority,brief_role,status,note
+H_to_D_sign_oriented_9_modules,V3_PRIMARY,unchanged_secondary_context_in_paper_presentation,ORIGINAL_RESULT_REUSED,HSS/JSS discovery; no direction changes; distinct scoring algorithm from D_to_H
+D_to_H_fixed200_per_cohort,V3_SECONDARY,focal_paper_question,ORIGINAL_RESULT_REPRODUCED_UNCHANGED,Age adjusted; BH4 retained; focal writing does not make prospectively primary
+three_cohort_REML_adhoc,NOT_IN_V3,focal_post_hoc_summary,POST_HOC_AFTER_V3_EXPOSURE,HSS/JSS/SSS same-study distinct cohorts; PEREZ separate
+HK_EE_LOO_and_mixed4,NOT_IN_V3,post_hoc_sensitivity_and_description,POST_HOC_AFTER_V3_EXPOSURE,No method choice by significance; mixed4 not common clinical estimand
+strict_reference_HSS_JSS,NOT_IN_V3,post_hoc_reference_sensitivity,POST_HOC_AFTER_V3_EXPOSURE,Nested samples; unchanged original scores; BH2
+discovery_direction_stability,PRIOR_POSTHOC_DIAGNOSTIC,reused_conditional_diagnostic,REUSED_NOT_RERUN,"Not a new signature, P value, or true direction error probability"

@@ -1,0 +1,16 @@
+{
+  "project": "DEX-induced C2C12 signature and human muscle impairment",
+  "target_journal": "Genes (MDPI)",
+  "article_type": "Brief Report",
+  "geo_accession": "GSE350219",
+  "geo_accession_source": "User supplied; manuscript reports currently private; public record not independently accessible in this audit",
+  "version_intended": "v1.0.0",
+  "version_tag_created": false,
+  "github_repository": "https://github.com/leishun23/c2c12-dex-muscle-transcriptomics",
+  "github_visibility": "PRIVATE_CREATED_EMPTY_PENDING_UPLOAD_APPROVAL",
+  "commit_sha": null,
+  "license": "MIT_USER_CONFIRMED_2026-10-11",
+  "input_policy": "No raw sequencing files, private count/expression matrices, participant-level records or credentials in Git",
+  "reference_table_set": "Frozen completed Brief Report S1-S7; matched to user-provided Genes DOCX",
+  "manuscript_sha256": "916024716d79d64c2b77528d3f5f6186cdaa481d9bc19e628a5842c337b6e23b"
+}

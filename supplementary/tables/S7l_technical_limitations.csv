@@ -1,0 +1,8 @@
+item,status,meaning
+Count source,VERIFIED_GENE_ESTIMATES_SEPARATE_FROM_FPKM,Vendor six-sample counts match archived six-sample counts
+Transcript quantification,NOT_FOUND_IN_AUTHORIZED_ROOTS,No quant.sf recovered; no automatic requantification
+Sample-specific effective length,UNAVAILABLE,No length offset; fixed gene width is not a substitute
+Culture independence,AUTHOR_CONFIRM,Reported in prior summary; primary lab records unavailable
+Batch and vehicle,AUTHOR_CONFIRM,Unknown is not evidence of absence
+Private sequence deposition,AUTHOR_CONFIRM,No accession invented and no upload performed
+This search scope,BOUNDED_READ_ONLY,Inventoried authorized directories with 2414 files; not entire disk

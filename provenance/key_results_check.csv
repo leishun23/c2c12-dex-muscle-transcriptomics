@@ -1,0 +1,11 @@
+result,manuscript_rounded,reproduced,passed
+HSS beta,0.915,0.9152103416169768,True
+JSS beta,0.477,0.4767227458907348,True
+SSS beta,0.263,0.2628012692825695,True
+PEREZ beta,0.557,0.556673752423626,True
+REML safeguarded HK beta,0.464,0.464173508599025,True
+REML safeguarded HK PValue,0.176,0.175783165724722,True
+HSS strict beta,0.925,0.9253450589277148,True
+JSS strict beta,0.826,0.8256815322356308,True
+14 day disuse beta,-0.901,-0.9011593633827796,True
+M02 bootstrap direction flips percent,45.05,45.050000000000004,True

@@ -1,0 +1,1511 @@
+file,column,passed,rows_original,rows_rerun,max_abs_delta
+results\private\all_gene_status_counts.csv,STRUCTURE,True,3,3,0.0
+results\private\all_gene_status_counts.csv,status,True,3,3,0.0
+results\private\all_gene_status_counts.csv,n,True,3,3,0.0
+results\private\all_genes_effects.csv.gz,STRUCTURE,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,gene_id,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,gene_name,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,gene_biotype,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,passed_primary_filter,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,n_samples_rounded_count_ge10,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,estimated_count_sum,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,all_zero,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,baseMean,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,log2FoldChange,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,lfcSE,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,stat,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,pvalue,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,padj,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,CI95_low,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,CI95_high,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,fold_change_DEX_over_Control,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,shrunken_log2FC,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,shrinkage_method,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,status,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,pvalue_underflow_zero,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,analysis_evidence,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,normalized_Control_mean,True,78298,78298,0.0
+results\private\all_genes_effects.csv.gz,normalized_DEX_mean,True,78298,78298,0.0
+results\private\candidate_panel.csv,STRUCTURE,True,9,9,0.0
+results\private\candidate_panel.csv,gene_id,True,9,9,0.0
+results\private\candidate_panel.csv,gene_name,True,9,9,0.0
+results\private\candidate_panel.csv,gene_biotype,True,9,9,0.0
+results\private\candidate_panel.csv,passed_primary_filter,True,9,9,0.0
+results\private\candidate_panel.csv,n_samples_rounded_count_ge10,True,9,9,0.0
+results\private\candidate_panel.csv,estimated_count_sum,True,9,9,0.0
+results\private\candidate_panel.csv,all_zero,True,9,9,0.0
+results\private\candidate_panel.csv,baseMean,True,9,9,0.0
+results\private\candidate_panel.csv,log2FoldChange,True,9,9,0.0
+results\private\candidate_panel.csv,lfcSE,True,9,9,0.0
+results\private\candidate_panel.csv,stat,True,9,9,0.0
+results\private\candidate_panel.csv,pvalue,True,9,9,0.0
+results\private\candidate_panel.csv,padj,True,9,9,0.0
+results\private\candidate_panel.csv,CI95_low,True,9,9,0.0
+results\private\candidate_panel.csv,CI95_high,True,9,9,0.0
+results\private\candidate_panel.csv,fold_change_DEX_over_Control,True,9,9,0.0
+results\private\candidate_panel.csv,shrunken_log2FC,True,9,9,0.0
+results\private\candidate_panel.csv,shrinkage_method,True,9,9,0.0
+results\private\candidate_panel.csv,status,True,9,9,0.0
+results\private\candidate_panel.csv,pvalue_underflow_zero,True,9,9,0.0
+results\private\candidate_panel.csv,analysis_evidence,True,9,9,0.0
+results\private\candidate_panel.csv,normalized_Control_mean,True,9,9,0.0
+results\private\candidate_panel.csv,normalized_DEX_mean,True,9,9,0.0
+results\private\deseq2_filterByExpr_sensitivity.csv.gz,STRUCTURE,True,14067,14067,0.0
+results\private\deseq2_filterByExpr_sensitivity.csv.gz,gene_id,True,14067,14067,0.0
+results\private\deseq2_filterByExpr_sensitivity.csv.gz,gene_name,True,14067,14067,0.0
+results\private\deseq2_filterByExpr_sensitivity.csv.gz,gene_biotype,True,14067,14067,0.0
+results\private\deseq2_filterByExpr_sensitivity.csv.gz,baseMean,True,14067,14067,0.0
+results\private\deseq2_filterByExpr_sensitivity.csv.gz,log2FoldChange,True,14067,14067,0.0
+results\private\deseq2_filterByExpr_sensitivity.csv.gz,lfcSE,True,14067,14067,0.0
+results\private\deseq2_filterByExpr_sensitivity.csv.gz,stat,True,14067,14067,0.0
+results\private\deseq2_filterByExpr_sensitivity.csv.gz,pvalue,True,14067,14067,0.0
+results\private\deseq2_filterByExpr_sensitivity.csv.gz,padj,True,14067,14067,0.0
+results\private\deseq2_filterByExpr_sensitivity.csv.gz,CI95_low,True,14067,14067,0.0
+results\private\deseq2_filterByExpr_sensitivity.csv.gz,CI95_high,True,14067,14067,0.0
+results\private\edger_fractional_ql_sensitivity.csv.gz,STRUCTURE,True,14292,14292,0.0
+results\private\edger_fractional_ql_sensitivity.csv.gz,gene_id,True,14292,14292,0.0
+results\private\edger_fractional_ql_sensitivity.csv.gz,gene_name,True,14292,14292,0.0
+results\private\edger_fractional_ql_sensitivity.csv.gz,gene_biotype,True,14292,14292,0.0
+results\private\edger_fractional_ql_sensitivity.csv.gz,logFC,True,14292,14292,0.0
+results\private\edger_fractional_ql_sensitivity.csv.gz,logCPM,True,14292,14292,0.0
+results\private\edger_fractional_ql_sensitivity.csv.gz,F,True,14292,14292,0.0
+results\private\edger_fractional_ql_sensitivity.csv.gz,PValue,True,14292,14292,0.0
+results\private\edger_fractional_ql_sensitivity.csv.gz,FDR,True,14292,14292,0.0
+results\private\edger_fractional_ql_sensitivity.csv.gz,SE,True,14292,14292,0.0
+results\private\edger_fractional_ql_sensitivity.csv.gz,CI95_low,True,14292,14292,0.0
+results\private\edger_fractional_ql_sensitivity.csv.gz,CI95_high,True,14292,14292,0.0
+results\private\edger_fractional_ql_sensitivity.csv.gz,SE_CI_status,True,14292,14292,0.0
+results\private\edger_sample_normalization.csv,STRUCTURE,True,6,6,0.0
+results\private\edger_sample_normalization.csv,sample,True,6,6,0.0
+results\private\edger_sample_normalization.csv,group,True,6,6,0.0
+results\private\edger_sample_normalization.csv,lib.size,True,6,6,0.0
+results\private\edger_sample_normalization.csv,norm.factors,True,6,6,0.0
+results\private\filter_membership.csv.gz,STRUCTURE,True,78298,78298,0.0
+results\private\filter_membership.csv.gz,gene_id,True,78298,78298,0.0
+results\private\filter_membership.csv.gz,legacy_keep,True,78298,78298,0.0
+results\private\filter_membership.csv.gz,filterByExpr_keep,True,78298,78298,0.0
+results\private\leave_one_sample_out_all_genes.csv.gz,STRUCTURE,True,85752,85752,0.0
+results\private\leave_one_sample_out_all_genes.csv.gz,baseMean,True,85752,85752,0.0
+results\private\leave_one_sample_out_all_genes.csv.gz,log2FoldChange,True,85752,85752,0.0
+results\private\leave_one_sample_out_all_genes.csv.gz,lfcSE,True,85752,85752,0.0
+results\private\leave_one_sample_out_all_genes.csv.gz,stat,True,85752,85752,0.0
+results\private\leave_one_sample_out_all_genes.csv.gz,pvalue,True,85752,85752,0.0
+results\private\leave_one_sample_out_all_genes.csv.gz,padj,True,85752,85752,0.0
+results\private\leave_one_sample_out_all_genes.csv.gz,gene_id,True,85752,85752,0.0
+results\private\leave_one_sample_out_all_genes.csv.gz,CI95_low,True,85752,85752,0.0
+results\private\leave_one_sample_out_all_genes.csv.gz,CI95_high,True,85752,85752,0.0
+results\private\leave_one_sample_out_all_genes.csv.gz,drop_sample,True,85752,85752,0.0
+results\private\leave_one_sample_out_all_genes.csv.gz,n_Control,True,85752,85752,0.0
+results\private\leave_one_sample_out_all_genes.csv.gz,n_DEX,True,85752,85752,0.0
+results\private\leave_one_sample_out_all_genes.csv.gz,gene_name,True,85752,85752,0.0
+results\private\leave_one_sample_out_candidates.csv,STRUCTURE,True,54,54,0.0
+results\private\leave_one_sample_out_candidates.csv,baseMean,True,54,54,0.0
+results\private\leave_one_sample_out_candidates.csv,log2FoldChange,True,54,54,0.0
+results\private\leave_one_sample_out_candidates.csv,lfcSE,True,54,54,0.0
+results\private\leave_one_sample_out_candidates.csv,stat,True,54,54,0.0
+results\private\leave_one_sample_out_candidates.csv,pvalue,True,54,54,0.0
+results\private\leave_one_sample_out_candidates.csv,padj,True,54,54,0.0
+results\private\leave_one_sample_out_candidates.csv,gene_id,True,54,54,0.0
+results\private\leave_one_sample_out_candidates.csv,CI95_low,True,54,54,0.0
+results\private\leave_one_sample_out_candidates.csv,CI95_high,True,54,54,0.0
+results\private\leave_one_sample_out_candidates.csv,drop_sample,True,54,54,0.0
+results\private\leave_one_sample_out_candidates.csv,n_Control,True,54,54,0.0
+results\private\leave_one_sample_out_candidates.csv,n_DEX,True,54,54,0.0
+results\private\leave_one_sample_out_candidates.csv,gene_name,True,54,54,0.0
+results\private\leave_one_sample_out_stability.csv.gz,STRUCTURE,True,14292,14292,0.0
+results\private\leave_one_sample_out_stability.csv.gz,gene_id,True,14292,14292,0.0
+results\private\leave_one_sample_out_stability.csv.gz,gene_name,True,14292,14292,0.0
+results\private\leave_one_sample_out_stability.csv.gz,primary_log2FC,True,14292,14292,0.0
+results\private\leave_one_sample_out_stability.csv.gz,LOSO_valid_fits,True,14292,14292,0.0
+results\private\leave_one_sample_out_stability.csv.gz,LOSO_same_direction,True,14292,14292,0.0
+results\private\leave_one_sample_out_stability.csv.gz,LOSO_min_log2FC,True,14292,14292,0.0
+results\private\leave_one_sample_out_stability.csv.gz,LOSO_max_log2FC,True,14292,14292,0.0
+results\private\leave_one_sample_out_stability_candidates.csv,STRUCTURE,True,9,9,0.0
+results\private\leave_one_sample_out_stability_candidates.csv,gene_id,True,9,9,0.0
+results\private\leave_one_sample_out_stability_candidates.csv,gene_name,True,9,9,0.0
+results\private\leave_one_sample_out_stability_candidates.csv,primary_log2FC,True,9,9,0.0
+results\private\leave_one_sample_out_stability_candidates.csv,LOSO_valid_fits,True,9,9,0.0
+results\private\leave_one_sample_out_stability_candidates.csv,LOSO_same_direction,True,9,9,0.0
+results\private\leave_one_sample_out_stability_candidates.csv,LOSO_min_log2FC,True,9,9,0.0
+results\private\leave_one_sample_out_stability_candidates.csv,LOSO_max_log2FC,True,9,9,0.0
+results\private\legacy_deseq2_comparison.csv.gz,STRUCTURE,True,14292,14292,0.0
+results\private\legacy_deseq2_comparison.csv.gz,gene_id,True,14292,14292,0.0
+results\private\legacy_deseq2_comparison.csv.gz,log2FC_delta,True,14292,14292,0.0
+results\private\legacy_deseq2_comparison.csv.gz,padj_delta,True,14292,14292,0.0
+results\private\modules\camera.csv,STRUCTURE,True,8,8,0.0
+results\private\modules\camera.csv,cohort,True,8,8,0.0
+results\private\modules\camera.csv,module,True,8,8,0.0
+results\private\modules\camera.csv,NGenes,True,8,8,0.0
+results\private\modules\camera.csv,Direction,True,8,8,0.0
+results\private\modules\camera.csv,PValue,True,8,8,0.0
+results\private\modules\camera.csv,FDR,True,8,8,0.0
+results\private\modules\module_coverage.csv,STRUCTURE,True,9,9,0.0
+results\private\modules\module_coverage.csv,cohort,True,9,9,0.0
+results\private\modules\module_coverage.csv,module,True,9,9,0.0
+results\private\modules\module_coverage.csv,frozen_size,True,9,9,0.0
+results\private\modules\module_coverage.csv,mapped_size,True,9,9,0.0
+results\private\modules\module_coverage.csv,coverage,True,9,9,0.0
+results\private\modules\module_coverage.csv,evaluable,True,9,9,0.0
+results\private\modules\module_coverage.csv,status,True,9,9,0.0
+results\private\modules\module_leave_target_out_status.csv,STRUCTURE,True,9,9,0.0
+results\private\modules\module_leave_target_out_status.csv,module,True,9,9,0.0
+results\private\modules\module_leave_target_out_status.csv,status,True,9,9,0.0
+results\private\modules\module_leave_target_out_status.csv,n_remaining,True,9,9,0.0
+results\private\modules\module_sample_scores.csv,STRUCTURE,True,48,48,0.0
+results\private\modules\module_sample_scores.csv,cohort,True,48,48,0.0
+results\private\modules\module_sample_scores.csv,module,True,48,48,0.0
+results\private\modules\module_sample_scores.csv,sample_id,True,48,48,0.0
+results\private\modules\module_sample_scores.csv,count_column,True,48,48,0.0
+results\private\modules\module_sample_scores.csv,group,True,48,48,0.0
+results\private\modules\module_sample_scores.csv,age,True,48,48,0.0
+results\private\modules\module_sample_scores.csv,raw_rank_score,True,48,48,0.0
+results\private\modules\module_sample_scores.csv,z_score,True,48,48,0.0
+results\private\modules\module_score_effects.csv,STRUCTURE,True,10,10,0.0
+results\private\modules\module_score_effects.csv,beta,True,10,10,0.0
+results\private\modules\module_score_effects.csv,SE,True,10,10,0.0
+results\private\modules\module_score_effects.csv,CI_low,True,10,10,0.0
+results\private\modules\module_score_effects.csv,CI_high,True,10,10,0.0
+results\private\modules\module_score_effects.csv,statistic,True,10,10,0.0
+results\private\modules\module_score_effects.csv,PValue,True,10,10,0.0
+results\private\modules\module_score_effects.csv,N,True,10,10,0.0
+results\private\modules\module_score_effects.csv,df,True,10,10,0.0
+results\private\modules\module_score_effects.csv,cohort,True,10,10,0.0
+results\private\modules\module_score_effects.csv,module,True,10,10,0.0
+results\private\modules\module_score_effects.csv,model,True,10,10,0.0
+results\private\modules\module_symbol_rows_selected.csv,STRUCTURE,True,11279,11279,0.0
+results\private\modules\module_symbol_rows_selected.csv,gene_id,True,11279,11279,0.0
+results\private\modules\module_symbol_rows_selected.csv,symbol,True,11279,11279,0.0
+results\private\modules\module_symbol_rows_selected.csv,mean_logCPM,True,11279,11279,0.0
+results\private\modules\mroast.csv,STRUCTURE,True,8,8,0.0
+results\private\modules\mroast.csv,cohort,True,8,8,0.0
+results\private\modules\mroast.csv,module,True,8,8,0.0
+results\private\modules\mroast.csv,NGenes,True,8,8,0.0
+results\private\modules\mroast.csv,PropDown,True,8,8,0.0
+results\private\modules\mroast.csv,PropUp,True,8,8,0.0
+results\private\modules\mroast.csv,Direction,True,8,8,0.0
+results\private\modules\mroast.csv,PValue,True,8,8,0.0
+results\private\modules\mroast.csv,FDR,True,8,8,0.0
+results\private\modules\mroast.csv,PValue.Mixed,True,8,8,0.0
+results\private\modules\mroast.csv,FDR.Mixed,True,8,8,0.0
+results\private\modules\voom_logCPM.csv.gz,STRUCTURE,True,14292,14292,0.0
+results\private\modules\voom_logCPM.csv.gz,gene_id,True,14292,14292,0.0
+results\private\modules\voom_logCPM.csv.gz,symbol,True,14292,14292,0.0
+results\private\modules\voom_logCPM.csv.gz,V1,True,14292,14292,0.0
+results\private\modules\voom_logCPM.csv.gz,V2,True,14292,14292,0.0
+results\private\modules\voom_logCPM.csv.gz,V3,True,14292,14292,0.0
+results\private\modules\voom_logCPM.csv.gz,DEX1,True,14292,14292,0.0
+results\private\modules\voom_logCPM.csv.gz,DEX2,True,14292,14292,0.0
+results\private\modules\voom_logCPM.csv.gz,DEX3,True,14292,14292,0.0
+results\private\normalized_expression.csv.gz,STRUCTURE,True,78298,78298,0.0
+results\private\normalized_expression.csv.gz,gene_id,True,78298,78298,0.0
+results\private\normalized_expression.csv.gz,gene_name,True,78298,78298,0.0
+results\private\normalized_expression.csv.gz,gene_biotype,True,78298,78298,0.0
+results\private\normalized_expression.csv.gz,V1,True,78298,78298,0.0
+results\private\normalized_expression.csv.gz,V2,True,78298,78298,0.0
+results\private\normalized_expression.csv.gz,V3,True,78298,78298,0.0
+results\private\normalized_expression.csv.gz,DEX1,True,78298,78298,0.0
+results\private\normalized_expression.csv.gz,DEX2,True,78298,78298,0.0
+results\private\normalized_expression.csv.gz,DEX3,True,78298,78298,0.0
+results\private\pca_coordinates.csv,STRUCTURE,True,6,6,0.0
+results\private\pca_coordinates.csv,sample,True,6,6,0.0
+results\private\pca_coordinates.csv,group,True,6,6,0.0
+results\private\pca_coordinates.csv,PC1,True,6,6,0.0
+results\private\pca_coordinates.csv,PC2,True,6,6,0.0
+results\private\pca_coordinates.csv,PC1_percent,True,6,6,0.0
+results\private\pca_coordinates.csv,PC2_percent,True,6,6,0.0
+results\private\sample_correlation.csv,STRUCTURE,True,6,6,0.0
+results\private\sample_correlation.csv,sample,True,6,6,0.0
+results\private\sample_correlation.csv,V1,True,6,6,0.0
+results\private\sample_correlation.csv,V2,True,6,6,0.0
+results\private\sample_correlation.csv,V3,True,6,6,0.0
+results\private\sample_correlation.csv,DEX1,True,6,6,0.0
+results\private\sample_correlation.csv,DEX2,True,6,6,0.0
+results\private\sample_correlation.csv,DEX3,True,6,6,0.0
+results\private\sample_distance.csv,STRUCTURE,True,6,6,0.0
+results\private\sample_distance.csv,sample,True,6,6,0.0
+results\private\sample_distance.csv,V1,True,6,6,0.0
+results\private\sample_distance.csv,V2,True,6,6,0.0
+results\private\sample_distance.csv,V3,True,6,6,0.0
+results\private\sample_distance.csv,DEX1,True,6,6,0.0
+results\private\sample_distance.csv,DEX2,True,6,6,0.0
+results\private\sample_distance.csv,DEX3,True,6,6,0.0
+results\private\sample_qc.csv,STRUCTURE,True,6,6,0.0
+results\private\sample_qc.csv,sample,True,6,6,0.0
+results\private\sample_qc.csv,group,True,6,6,0.0
+results\private\sample_qc.csv,fractional_library_sum,True,6,6,0.0
+results\private\sample_qc.csv,rounded_library_sum,True,6,6,0.0
+results\private\sample_qc.csv,sizeFactor,True,6,6,0.0
+results\private\sample_qc.csv,detected_ge1,True,6,6,0.0
+results\private\sample_qc.csv,detected_ge10,True,6,6,0.0
+results\private\vst_expression.csv.gz,STRUCTURE,True,14292,14292,0.0
+results\private\vst_expression.csv.gz,gene_id,True,14292,14292,0.0
+results\private\vst_expression.csv.gz,gene_name,True,14292,14292,0.0
+results\private\vst_expression.csv.gz,gene_biotype,True,14292,14292,0.0
+results\private\vst_expression.csv.gz,V1,True,14292,14292,0.0
+results\private\vst_expression.csv.gz,V2,True,14292,14292,0.0
+results\private\vst_expression.csv.gz,V3,True,14292,14292,0.0
+results\private\vst_expression.csv.gz,DEX1,True,14292,14292,0.0
+results\private\vst_expression.csv.gz,DEX2,True,14292,14292,0.0
+results\private\vst_expression.csv.gz,DEX3,True,14292,14292,0.0
+results\public\camera_all_global_FDR.csv,STRUCTURE,True,34,34,0.0
+results\public\camera_all_global_FDR.csv,cohort,True,34,34,0.0
+results\public\camera_all_global_FDR.csv,module,True,34,34,0.0
+results\public\camera_all_global_FDR.csv,NGenes,True,34,34,0.0
+results\public\camera_all_global_FDR.csv,Direction,True,34,34,0.0
+results\public\camera_all_global_FDR.csv,PValue,True,34,34,0.0
+results\public\camera_all_global_FDR.csv,FDR,True,34,34,0.0
+results\public\camera_all_global_FDR.csv,FDR_global_36,True,34,34,0.0
+results\public\HSS\all_genes_effects.csv.gz,STRUCTURE,True,65222,65222,0.0
+results\public\HSS\all_genes_effects.csv.gz,gene_id,True,65222,65222,0.0
+results\public\HSS\all_genes_effects.csv.gz,symbol,True,65222,65222,0.0
+results\public\HSS\all_genes_effects.csv.gz,log2FC,True,65222,65222,0.0
+results\public\HSS\all_genes_effects.csv.gz,SE,True,65222,65222,0.0
+results\public\HSS\all_genes_effects.csv.gz,CI_low,True,65222,65222,0.0
+results\public\HSS\all_genes_effects.csv.gz,CI_high,True,65222,65222,0.0
+results\public\HSS\all_genes_effects.csv.gz,statistic,True,65222,65222,0.0
+results\public\HSS\all_genes_effects.csv.gz,PValue,True,65222,65222,0.0
+results\public\HSS\all_genes_effects.csv.gz,FDR,True,65222,65222,0.0
+results\public\HSS\all_genes_effects.csv.gz,mean_logCPM,True,65222,65222,0.0
+results\public\HSS\all_genes_effects.csv.gz,status,True,65222,65222,0.0
+results\public\HSS\all_genes_effects.csv.gz,method,True,65222,65222,0.0
+results\public\HSS\all_genes_effects.csv.gz,contrast,True,65222,65222,0.0
+results\public\HSS\camera.csv,STRUCTURE,True,9,9,0.0
+results\public\HSS\camera.csv,cohort,True,9,9,0.0
+results\public\HSS\camera.csv,module,True,9,9,0.0
+results\public\HSS\camera.csv,NGenes,True,9,9,0.0
+results\public\HSS\camera.csv,Direction,True,9,9,0.0
+results\public\HSS\camera.csv,PValue,True,9,9,0.0
+results\public\HSS\camera.csv,FDR,True,9,9,0.0
+results\public\HSS\module_coverage.csv,STRUCTURE,True,9,9,0.0
+results\public\HSS\module_coverage.csv,cohort,True,9,9,0.0
+results\public\HSS\module_coverage.csv,module,True,9,9,0.0
+results\public\HSS\module_coverage.csv,frozen_size,True,9,9,0.0
+results\public\HSS\module_coverage.csv,mapped_size,True,9,9,0.0
+results\public\HSS\module_coverage.csv,coverage,True,9,9,0.0
+results\public\HSS\module_coverage.csv,evaluable,True,9,9,0.0
+results\public\HSS\module_sample_scores.csv,STRUCTURE,True,360,360,0.0
+results\public\HSS\module_sample_scores.csv,cohort,True,360,360,0.0
+results\public\HSS\module_sample_scores.csv,module,True,360,360,0.0
+results\public\HSS\module_sample_scores.csv,sample_id,True,360,360,0.0
+results\public\HSS\module_sample_scores.csv,count_column,True,360,360,0.0
+results\public\HSS\module_sample_scores.csv,group,True,360,360,0.0
+results\public\HSS\module_sample_scores.csv,age,True,360,360,0.0
+results\public\HSS\module_sample_scores.csv,raw_rank_score,True,360,360,0.0
+results\public\HSS\module_sample_scores.csv,z_score,True,360,360,0.0
+results\public\HSS\module_score_effects.csv,STRUCTURE,True,21,21,0.0
+results\public\HSS\module_score_effects.csv,beta,True,21,21,0.0
+results\public\HSS\module_score_effects.csv,SE,True,21,21,0.0
+results\public\HSS\module_score_effects.csv,CI_low,True,21,21,0.0
+results\public\HSS\module_score_effects.csv,CI_high,True,21,21,0.0
+results\public\HSS\module_score_effects.csv,statistic,True,21,21,0.0
+results\public\HSS\module_score_effects.csv,PValue,True,21,21,0.0
+results\public\HSS\module_score_effects.csv,N,True,21,21,0.0
+results\public\HSS\module_score_effects.csv,df,True,21,21,0.0
+results\public\HSS\module_score_effects.csv,cohort,True,21,21,0.0
+results\public\HSS\module_score_effects.csv,module,True,21,21,0.0
+results\public\HSS\module_score_effects.csv,model,True,21,21,0.0
+results\public\HSS\mroast.csv,STRUCTURE,True,9,9,0.0
+results\public\HSS\mroast.csv,cohort,True,9,9,0.0
+results\public\HSS\mroast.csv,module,True,9,9,0.0
+results\public\HSS\mroast.csv,NGenes,True,9,9,0.0
+results\public\HSS\mroast.csv,PropDown,True,9,9,0.0
+results\public\HSS\mroast.csv,PropUp,True,9,9,0.0
+results\public\HSS\mroast.csv,Direction,True,9,9,0.0
+results\public\HSS\mroast.csv,PValue,True,9,9,0.0
+results\public\HSS\mroast.csv,FDR,True,9,9,0.0
+results\public\HSS\mroast.csv,PValue.Mixed,True,9,9,0.0
+results\public\HSS\mroast.csv,FDR.Mixed,True,9,9,0.0
+results\public\HSS\normalization.csv,STRUCTURE,True,40,40,0.0
+results\public\HSS\normalization.csv,sample_id,True,40,40,0.0
+results\public\HSS\normalization.csv,count_column,True,40,40,0.0
+results\public\HSS\normalization.csv,library_size,True,40,40,0.0
+results\public\HSS\normalization.csv,TMM_norm_factor,True,40,40,0.0
+results\public\HSS\PCA_scores.csv,STRUCTURE,True,40,40,0.0
+results\public\HSS\PCA_scores.csv,sample_id,True,40,40,0.0
+results\public\HSS\PCA_scores.csv,group,True,40,40,0.0
+results\public\HSS\PCA_scores.csv,PC1,True,40,40,0.0
+results\public\HSS\PCA_scores.csv,PC2,True,40,40,0.0
+results\public\HSS\PCA_scores.csv,PC3,True,40,40,0.0
+results\public\HSS\removed_non_gene_rows.csv,STRUCTURE,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,gene_id,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 1,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 2,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 3,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 4,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 5,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 6,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 7,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 8,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 9,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 10,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 11,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 12,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 13,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 14,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 15,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 16,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 17,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 18,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 19,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 20,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 21,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 22,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 23,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 24,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 25,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 26,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 27,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 28,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 29,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 30,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 31,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 32,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 33,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 34,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 35,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 36,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 37,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 38,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 39,True,5,5,0.0
+results\public\HSS\removed_non_gene_rows.csv,Sample 40,True,5,5,0.0
+results\public\HSS\sample_correlations.csv,STRUCTURE,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Unnamed: 0,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 1,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 2,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 3,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 4,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 5,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 6,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 7,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 8,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 9,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 10,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 11,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 12,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 13,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 14,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 15,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 16,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 17,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 18,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 19,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 20,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 21,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 22,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 23,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 24,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 25,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 26,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 27,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 28,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 29,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 30,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 31,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 32,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 33,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 34,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 35,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 36,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 37,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 38,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 39,True,40,40,0.0
+results\public\HSS\sample_correlations.csv,Sample 40,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,STRUCTURE,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,title,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,geo_accession,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,source_name_ch1,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,organism_ch1,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,population,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,sarcopenia status,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,low muscle mass,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,low muscle strength and/or low physical performance,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,sex,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,age (yr),True,40,40,0.0
+results\public\HSS\sample_manifest.csv,tissue,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,platform_id,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,cohort,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,count_column,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,sample_id,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,subject_id,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,group,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,age,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,sex_source,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,batch,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,independence,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,primary_eligible,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,exclusion_reason,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,qc_total_reads,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,qc_unique_reads,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,qc_unique_fraction,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,age_source_unit,True,40,40,0.0
+results\public\HSS\sample_manifest.csv,age_c,True,40,40,0.0
+results\public\HSS\symbol_rows_selected.csv,STRUCTURE,True,14794,14794,0.0
+results\public\HSS\symbol_rows_selected.csv,gene_id,True,14794,14794,0.0
+results\public\HSS\symbol_rows_selected.csv,symbol,True,14794,14794,0.0
+results\public\HSS\symbol_rows_selected.csv,mean_logCPM,True,14794,14794,0.0
+results\public\HSS\voom_logCPM.csv.gz,STRUCTURE,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,gene_id,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,symbol,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 1,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 2,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 3,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 4,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 5,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 6,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 7,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 8,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 9,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 10,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 11,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 12,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 13,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 14,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 15,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 16,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 17,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 18,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 19,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 20,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 21,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 22,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 23,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 24,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 25,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 26,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 27,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 28,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 29,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 30,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 31,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 32,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 33,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 34,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 35,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 36,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 37,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 38,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 39,True,22829,22829,0.0
+results\public\HSS\voom_logCPM.csv.gz,Sample 40,True,22829,22829,0.0
+results\public\JSS\all_genes_effects.csv.gz,STRUCTURE,True,65222,65222,0.0
+results\public\JSS\all_genes_effects.csv.gz,gene_id,True,65222,65222,0.0
+results\public\JSS\all_genes_effects.csv.gz,symbol,True,65222,65222,0.0
+results\public\JSS\all_genes_effects.csv.gz,log2FC,True,65222,65222,0.0
+results\public\JSS\all_genes_effects.csv.gz,SE,True,65222,65222,0.0
+results\public\JSS\all_genes_effects.csv.gz,CI_low,True,65222,65222,0.0
+results\public\JSS\all_genes_effects.csv.gz,CI_high,True,65222,65222,0.0
+results\public\JSS\all_genes_effects.csv.gz,statistic,True,65222,65222,0.0
+results\public\JSS\all_genes_effects.csv.gz,PValue,True,65222,65222,0.0
+results\public\JSS\all_genes_effects.csv.gz,FDR,True,65222,65222,0.0
+results\public\JSS\all_genes_effects.csv.gz,mean_logCPM,True,65222,65222,0.0
+results\public\JSS\all_genes_effects.csv.gz,status,True,65222,65222,0.0
+results\public\JSS\all_genes_effects.csv.gz,method,True,65222,65222,0.0
+results\public\JSS\all_genes_effects.csv.gz,contrast,True,65222,65222,0.0
+results\public\JSS\camera.csv,STRUCTURE,True,9,9,0.0
+results\public\JSS\camera.csv,cohort,True,9,9,0.0
+results\public\JSS\camera.csv,module,True,9,9,0.0
+results\public\JSS\camera.csv,NGenes,True,9,9,0.0
+results\public\JSS\camera.csv,Direction,True,9,9,0.0
+results\public\JSS\camera.csv,PValue,True,9,9,0.0
+results\public\JSS\camera.csv,FDR,True,9,9,0.0
+results\public\JSS\module_coverage.csv,STRUCTURE,True,9,9,0.0
+results\public\JSS\module_coverage.csv,cohort,True,9,9,0.0
+results\public\JSS\module_coverage.csv,module,True,9,9,0.0
+results\public\JSS\module_coverage.csv,frozen_size,True,9,9,0.0
+results\public\JSS\module_coverage.csv,mapped_size,True,9,9,0.0
+results\public\JSS\module_coverage.csv,coverage,True,9,9,0.0
+results\public\JSS\module_coverage.csv,evaluable,True,9,9,0.0
+results\public\JSS\module_sample_scores.csv,STRUCTURE,True,351,351,0.0
+results\public\JSS\module_sample_scores.csv,cohort,True,351,351,0.0
+results\public\JSS\module_sample_scores.csv,module,True,351,351,0.0
+results\public\JSS\module_sample_scores.csv,sample_id,True,351,351,0.0
+results\public\JSS\module_sample_scores.csv,count_column,True,351,351,0.0
+results\public\JSS\module_sample_scores.csv,group,True,351,351,0.0
+results\public\JSS\module_sample_scores.csv,age,True,351,351,0.0
+results\public\JSS\module_sample_scores.csv,raw_rank_score,True,351,351,0.0
+results\public\JSS\module_sample_scores.csv,z_score,True,351,351,0.0
+results\public\JSS\module_score_effects.csv,STRUCTURE,True,21,21,0.0
+results\public\JSS\module_score_effects.csv,beta,True,21,21,0.0
+results\public\JSS\module_score_effects.csv,SE,True,21,21,0.0
+results\public\JSS\module_score_effects.csv,CI_low,True,21,21,0.0
+results\public\JSS\module_score_effects.csv,CI_high,True,21,21,0.0
+results\public\JSS\module_score_effects.csv,statistic,True,21,21,0.0
+results\public\JSS\module_score_effects.csv,PValue,True,21,21,0.0
+results\public\JSS\module_score_effects.csv,N,True,21,21,0.0
+results\public\JSS\module_score_effects.csv,df,True,21,21,0.0
+results\public\JSS\module_score_effects.csv,cohort,True,21,21,0.0
+results\public\JSS\module_score_effects.csv,module,True,21,21,0.0
+results\public\JSS\module_score_effects.csv,model,True,21,21,0.0
+results\public\JSS\mroast.csv,STRUCTURE,True,9,9,0.0
+results\public\JSS\mroast.csv,cohort,True,9,9,0.0
+results\public\JSS\mroast.csv,module,True,9,9,0.0
+results\public\JSS\mroast.csv,NGenes,True,9,9,0.0
+results\public\JSS\mroast.csv,PropDown,True,9,9,0.0
+results\public\JSS\mroast.csv,PropUp,True,9,9,0.0
+results\public\JSS\mroast.csv,Direction,True,9,9,0.0
+results\public\JSS\mroast.csv,PValue,True,9,9,0.0
+results\public\JSS\mroast.csv,FDR,True,9,9,0.0
+results\public\JSS\mroast.csv,PValue.Mixed,True,9,9,0.0
+results\public\JSS\mroast.csv,FDR.Mixed,True,9,9,0.0
+results\public\JSS\normalization.csv,STRUCTURE,True,39,39,0.0
+results\public\JSS\normalization.csv,sample_id,True,39,39,0.0
+results\public\JSS\normalization.csv,count_column,True,39,39,0.0
+results\public\JSS\normalization.csv,library_size,True,39,39,0.0
+results\public\JSS\normalization.csv,TMM_norm_factor,True,39,39,0.0
+results\public\JSS\PCA_scores.csv,STRUCTURE,True,39,39,0.0
+results\public\JSS\PCA_scores.csv,sample_id,True,39,39,0.0
+results\public\JSS\PCA_scores.csv,group,True,39,39,0.0
+results\public\JSS\PCA_scores.csv,PC1,True,39,39,0.0
+results\public\JSS\PCA_scores.csv,PC2,True,39,39,0.0
+results\public\JSS\PCA_scores.csv,PC3,True,39,39,0.0
+results\public\JSS\removed_non_gene_rows.csv,STRUCTURE,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,gene_id,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 1,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 2,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 3,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 4,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 5,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 6,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 7,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 8,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 9,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 10,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 11,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 12,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 13,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 14,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 15,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 16,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 17,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 18,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 19,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 20,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 21,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 22,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 23,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 24,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 25,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 26,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 27,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 28,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 29,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 30,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 31,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 32,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 33,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 34,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 35,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 36,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 37,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 38,True,5,5,0.0
+results\public\JSS\removed_non_gene_rows.csv,Sample 39,True,5,5,0.0
+results\public\JSS\sample_correlations.csv,STRUCTURE,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Unnamed: 0,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 1,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 2,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 3,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 4,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 5,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 6,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 7,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 8,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 9,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 10,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 11,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 12,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 13,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 14,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 15,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 16,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 17,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 18,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 19,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 20,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 21,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 22,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 23,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 24,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 25,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 26,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 27,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 28,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 29,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 30,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 31,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 32,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 33,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 34,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 35,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 36,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 37,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 38,True,39,39,0.0
+results\public\JSS\sample_correlations.csv,Sample 39,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,STRUCTURE,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,title,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,geo_accession,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,source_name_ch1,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,organism_ch1,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,population,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,sarcopenia status,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,low muscle mass,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,low muscle strength and/or low physical performance,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,sex,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,age (yr),True,39,39,0.0
+results\public\JSS\sample_manifest.csv,tissue,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,platform_id,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,cohort,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,count_column,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,sample_id,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,subject_id,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,group,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,age,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,sex_source,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,batch,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,independence,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,primary_eligible,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,exclusion_reason,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,qc_total_reads,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,qc_unique_reads,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,qc_unique_fraction,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,age_source_unit,True,39,39,0.0
+results\public\JSS\sample_manifest.csv,age_c,True,39,39,0.0
+results\public\JSS\symbol_rows_selected.csv,STRUCTURE,True,14350,14350,0.0
+results\public\JSS\symbol_rows_selected.csv,gene_id,True,14350,14350,0.0
+results\public\JSS\symbol_rows_selected.csv,symbol,True,14350,14350,0.0
+results\public\JSS\symbol_rows_selected.csv,mean_logCPM,True,14350,14350,0.0
+results\public\JSS\voom_logCPM.csv.gz,STRUCTURE,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,gene_id,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,symbol,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 1,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 2,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 3,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 4,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 5,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 6,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 7,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 8,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 9,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 10,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 11,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 12,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 13,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 14,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 15,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 16,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 17,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 18,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 19,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 20,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 21,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 22,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 23,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 24,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 25,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 26,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 27,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 28,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 29,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 30,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 31,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 32,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 33,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 34,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 35,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 36,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 37,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 38,True,21473,21473,0.0
+results\public\JSS\voom_logCPM.csv.gz,Sample 39,True,21473,21473,0.0
+results\public\module_coverage_all.csv,STRUCTURE,True,36,36,0.0
+results\public\module_coverage_all.csv,cohort,True,36,36,0.0
+results\public\module_coverage_all.csv,module,True,36,36,0.0
+results\public\module_coverage_all.csv,frozen_size,True,36,36,0.0
+results\public\module_coverage_all.csv,mapped_size,True,36,36,0.0
+results\public\module_coverage_all.csv,coverage,True,36,36,0.0
+results\public\module_coverage_all.csv,evaluable,True,36,36,0.0
+results\public\module_score_effects_all.csv,STRUCTURE,True,88,88,0.0
+results\public\module_score_effects_all.csv,beta,True,88,88,0.0
+results\public\module_score_effects_all.csv,SE,True,88,88,0.0
+results\public\module_score_effects_all.csv,CI_low,True,88,88,0.0
+results\public\module_score_effects_all.csv,CI_high,True,88,88,0.0
+results\public\module_score_effects_all.csv,statistic,True,88,88,0.0
+results\public\module_score_effects_all.csv,PValue,True,88,88,0.0
+results\public\module_score_effects_all.csv,N,True,88,88,0.0
+results\public\module_score_effects_all.csv,df,True,88,88,0.0
+results\public\module_score_effects_all.csv,cohort,True,88,88,0.0
+results\public\module_score_effects_all.csv,module,True,88,88,0.0
+results\public\module_score_effects_all.csv,model,True,88,88,0.0
+results\public\module_score_effects_all.csv,FDR_global_primary,True,88,88,0.0
+results\public\mroast_all_global_FDR.csv,STRUCTURE,True,34,34,0.0
+results\public\mroast_all_global_FDR.csv,cohort,True,34,34,0.0
+results\public\mroast_all_global_FDR.csv,module,True,34,34,0.0
+results\public\mroast_all_global_FDR.csv,NGenes,True,34,34,0.0
+results\public\mroast_all_global_FDR.csv,PropDown,True,34,34,0.0
+results\public\mroast_all_global_FDR.csv,PropUp,True,34,34,0.0
+results\public\mroast_all_global_FDR.csv,Direction,True,34,34,0.0
+results\public\mroast_all_global_FDR.csv,PValue,True,34,34,0.0
+results\public\mroast_all_global_FDR.csv,FDR,True,34,34,0.0
+results\public\mroast_all_global_FDR.csv,PValue.Mixed,True,34,34,0.0
+results\public\mroast_all_global_FDR.csv,FDR.Mixed,True,34,34,0.0
+results\public\mroast_all_global_FDR.csv,FDR_global_36,True,34,34,0.0
+results\public\PEREZ\all_genes_effects.csv.gz,STRUCTURE,True,36694,36694,0.0
+results\public\PEREZ\all_genes_effects.csv.gz,gene_id,True,36694,36694,0.0
+results\public\PEREZ\all_genes_effects.csv.gz,symbol,True,36694,36694,0.0
+results\public\PEREZ\all_genes_effects.csv.gz,log2FC,True,36694,36694,0.0
+results\public\PEREZ\all_genes_effects.csv.gz,SE,True,36694,36694,0.0
+results\public\PEREZ\all_genes_effects.csv.gz,CI_low,True,36694,36694,0.0
+results\public\PEREZ\all_genes_effects.csv.gz,CI_high,True,36694,36694,0.0
+results\public\PEREZ\all_genes_effects.csv.gz,statistic,True,36694,36694,0.0
+results\public\PEREZ\all_genes_effects.csv.gz,PValue,True,36694,36694,0.0
+results\public\PEREZ\all_genes_effects.csv.gz,FDR,True,36694,36694,0.0
+results\public\PEREZ\all_genes_effects.csv.gz,mean_logCPM,True,36694,36694,0.0
+results\public\PEREZ\all_genes_effects.csv.gz,status,True,36694,36694,0.0
+results\public\PEREZ\all_genes_effects.csv.gz,method,True,36694,36694,0.0
+results\public\PEREZ\all_genes_effects.csv.gz,contrast,True,36694,36694,0.0
+results\public\PEREZ\camera.csv,STRUCTURE,True,7,7,0.0
+results\public\PEREZ\camera.csv,cohort,True,7,7,0.0
+results\public\PEREZ\camera.csv,module,True,7,7,0.0
+results\public\PEREZ\camera.csv,NGenes,True,7,7,0.0
+results\public\PEREZ\camera.csv,Direction,True,7,7,0.0
+results\public\PEREZ\camera.csv,PValue,True,7,7,0.0
+results\public\PEREZ\camera.csv,FDR,True,7,7,0.0
+results\public\PEREZ\module_coverage.csv,STRUCTURE,True,9,9,0.0
+results\public\PEREZ\module_coverage.csv,cohort,True,9,9,0.0
+results\public\PEREZ\module_coverage.csv,module,True,9,9,0.0
+results\public\PEREZ\module_coverage.csv,frozen_size,True,9,9,0.0
+results\public\PEREZ\module_coverage.csv,mapped_size,True,9,9,0.0
+results\public\PEREZ\module_coverage.csv,coverage,True,9,9,0.0
+results\public\PEREZ\module_coverage.csv,evaluable,True,9,9,0.0
+results\public\PEREZ\module_sample_scores.csv,STRUCTURE,True,371,371,0.0
+results\public\PEREZ\module_sample_scores.csv,cohort,True,371,371,0.0
+results\public\PEREZ\module_sample_scores.csv,module,True,371,371,0.0
+results\public\PEREZ\module_sample_scores.csv,sample_id,True,371,371,0.0
+results\public\PEREZ\module_sample_scores.csv,count_column,True,371,371,0.0
+results\public\PEREZ\module_sample_scores.csv,group,True,371,371,0.0
+results\public\PEREZ\module_sample_scores.csv,age,True,371,371,0.0
+results\public\PEREZ\module_sample_scores.csv,raw_rank_score,True,371,371,0.0
+results\public\PEREZ\module_sample_scores.csv,z_score,True,371,371,0.0
+results\public\PEREZ\module_score_effects.csv,STRUCTURE,True,16,16,0.0
+results\public\PEREZ\module_score_effects.csv,beta,True,16,16,0.0
+results\public\PEREZ\module_score_effects.csv,SE,True,16,16,0.0
+results\public\PEREZ\module_score_effects.csv,CI_low,True,16,16,0.0
+results\public\PEREZ\module_score_effects.csv,CI_high,True,16,16,0.0
+results\public\PEREZ\module_score_effects.csv,statistic,True,16,16,0.0
+results\public\PEREZ\module_score_effects.csv,PValue,True,16,16,0.0
+results\public\PEREZ\module_score_effects.csv,N,True,16,16,0.0
+results\public\PEREZ\module_score_effects.csv,df,True,16,16,0.0
+results\public\PEREZ\module_score_effects.csv,cohort,True,16,16,0.0
+results\public\PEREZ\module_score_effects.csv,module,True,16,16,0.0
+results\public\PEREZ\module_score_effects.csv,model,True,16,16,0.0
+results\public\PEREZ\mroast.csv,STRUCTURE,True,7,7,0.0
+results\public\PEREZ\mroast.csv,cohort,True,7,7,0.0
+results\public\PEREZ\mroast.csv,module,True,7,7,0.0
+results\public\PEREZ\mroast.csv,NGenes,True,7,7,0.0
+results\public\PEREZ\mroast.csv,PropDown,True,7,7,0.0
+results\public\PEREZ\mroast.csv,PropUp,True,7,7,0.0
+results\public\PEREZ\mroast.csv,Direction,True,7,7,0.0
+results\public\PEREZ\mroast.csv,PValue,True,7,7,0.0
+results\public\PEREZ\mroast.csv,FDR,True,7,7,0.0
+results\public\PEREZ\mroast.csv,PValue.Mixed,True,7,7,0.0
+results\public\PEREZ\mroast.csv,FDR.Mixed,True,7,7,0.0
+results\public\PEREZ\normalization.csv,STRUCTURE,True,53,53,0.0
+results\public\PEREZ\normalization.csv,sample_id,True,53,53,0.0
+results\public\PEREZ\normalization.csv,count_column,True,53,53,0.0
+results\public\PEREZ\normalization.csv,library_size,True,53,53,0.0
+results\public\PEREZ\normalization.csv,TMM_norm_factor,True,53,53,0.0
+results\public\PEREZ\PCA_scores.csv,STRUCTURE,True,53,53,0.0
+results\public\PEREZ\PCA_scores.csv,sample_id,True,53,53,0.0
+results\public\PEREZ\PCA_scores.csv,group,True,53,53,0.0
+results\public\PEREZ\PCA_scores.csv,PC1,True,53,53,0.0
+results\public\PEREZ\PCA_scores.csv,PC2,True,53,53,0.0
+results\public\PEREZ\PCA_scores.csv,PC3,True,53,53,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,STRUCTURE,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,gene_id,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_10,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_11,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_13,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_14,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_15,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_16,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_17,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_18,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_19,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_1,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_20,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_21,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_22,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_23,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_24,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_25,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_26,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_27,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_29,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_2,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_30,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_32,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_33,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_34,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_35,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_37,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_38,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_39,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_3,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_40,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_41,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_42,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_43,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_44,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_45,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_46,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_47,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_48,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_49,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_4,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_50,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_51,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_52,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_53,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_54,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_55,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_56,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_57,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_58,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_59,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_5,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_60,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_61,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_62,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_63,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_64,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_65,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_66,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_67,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_68,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_6,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_70,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_71,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_72,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_73,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_74,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_75,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_76,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_77,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_78,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_79,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_7,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_80,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_81,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_8,True,0,0,0.0
+results\public\PEREZ\removed_non_gene_rows.csv,X_9,True,0,0,0.0
+results\public\PEREZ\sample_correlations.csv,STRUCTURE,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,Unnamed: 0,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_10,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_11,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_13,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_14,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_15,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_16,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_17,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_18,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_19,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_1,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_20,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_21,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_22,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_23,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_24,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_25,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_26,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_27,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_29,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_2,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_30,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_33,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_34,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_35,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_37,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_38,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_39,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_40,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_41,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_42,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_43,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_44,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_45,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_46,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_47,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_48,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_49,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_4,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_5,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_6,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_71,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_72,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_73,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_74,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_75,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_76,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_77,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_78,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_7,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_80,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_81,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_8,True,53,53,0.0
+results\public\PEREZ\sample_correlations.csv,X_9,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,STRUCTURE,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,title,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,geo_accession,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,source_name_ch1,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,organism_ch1,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,group,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,tissue,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,age,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,6 min walk test (m/s),True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,biodex (kg),True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,time up and go (s),True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,sppb,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,grip strength (kg),True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,leg press (kg),True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,platform_id,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,cohort,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,count_column,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,sample_id,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,subject_id,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,source_group,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,sex,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,sex_source,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,batch,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,independence,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,age_source_unit,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,biodex_peak_torque_unit_audit,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,functional_grouping_independence,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,primary_eligible,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,exclusion_reason,True,53,53,0.0
+results\public\PEREZ\sample_manifest.csv,age_c,True,53,53,0.0
+results\public\PEREZ\symbol_rows_selected.csv,STRUCTURE,True,8304,8304,0.0
+results\public\PEREZ\symbol_rows_selected.csv,gene_id,True,8304,8304,0.0
+results\public\PEREZ\symbol_rows_selected.csv,symbol,True,8304,8304,0.0
+results\public\PEREZ\symbol_rows_selected.csv,mean_logCPM,True,8304,8304,0.0
+results\public\PEREZ\TUG_associations.csv,STRUCTURE,True,7,7,0.0
+results\public\PEREZ\TUG_associations.csv,beta,True,7,7,0.0
+results\public\PEREZ\TUG_associations.csv,SE,True,7,7,0.0
+results\public\PEREZ\TUG_associations.csv,CI_low,True,7,7,0.0
+results\public\PEREZ\TUG_associations.csv,CI_high,True,7,7,0.0
+results\public\PEREZ\TUG_associations.csv,statistic,True,7,7,0.0
+results\public\PEREZ\TUG_associations.csv,PValue,True,7,7,0.0
+results\public\PEREZ\TUG_associations.csv,N,True,7,7,0.0
+results\public\PEREZ\TUG_associations.csv,df,True,7,7,0.0
+results\public\PEREZ\TUG_associations.csv,cohort,True,7,7,0.0
+results\public\PEREZ\TUG_associations.csv,module,True,7,7,0.0
+results\public\PEREZ\TUG_associations.csv,exposure,True,7,7,0.0
+results\public\PEREZ\TUG_associations.csv,validation_status,True,7,7,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,STRUCTURE,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,gene_id,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,symbol,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_10,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_11,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_13,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_14,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_15,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_16,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_17,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_18,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_19,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_1,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_20,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_21,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_22,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_23,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_24,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_25,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_26,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_27,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_29,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_2,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_30,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_33,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_34,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_35,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_37,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_38,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_39,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_40,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_41,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_42,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_43,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_44,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_45,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_46,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_47,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_48,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_49,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_4,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_5,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_6,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_71,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_72,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_73,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_74,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_75,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_76,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_77,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_78,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_7,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_80,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_81,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_8,True,8304,8304,0.0
+results\public\PEREZ\voom_logCPM.csv.gz,X_9,True,8304,8304,0.0
+results\public\SSS\all_genes_effects.csv.gz,STRUCTURE,True,65217,65217,0.0
+results\public\SSS\all_genes_effects.csv.gz,gene_id,True,65217,65217,0.0
+results\public\SSS\all_genes_effects.csv.gz,symbol,True,65217,65217,0.0
+results\public\SSS\all_genes_effects.csv.gz,log2FC,True,65217,65217,0.0
+results\public\SSS\all_genes_effects.csv.gz,SE,True,65217,65217,0.0
+results\public\SSS\all_genes_effects.csv.gz,CI_low,True,65217,65217,0.0
+results\public\SSS\all_genes_effects.csv.gz,CI_high,True,65217,65217,0.0
+results\public\SSS\all_genes_effects.csv.gz,statistic,True,65217,65217,0.0
+results\public\SSS\all_genes_effects.csv.gz,PValue,True,65217,65217,0.0
+results\public\SSS\all_genes_effects.csv.gz,FDR,True,65217,65217,0.0
+results\public\SSS\all_genes_effects.csv.gz,mean_logCPM,True,65217,65217,0.0
+results\public\SSS\all_genes_effects.csv.gz,status,True,65217,65217,0.0
+results\public\SSS\all_genes_effects.csv.gz,method,True,65217,65217,0.0
+results\public\SSS\all_genes_effects.csv.gz,contrast,True,65217,65217,0.0
+results\public\SSS\camera.csv,STRUCTURE,True,9,9,0.0
+results\public\SSS\camera.csv,cohort,True,9,9,0.0
+results\public\SSS\camera.csv,module,True,9,9,0.0
+results\public\SSS\camera.csv,NGenes,True,9,9,0.0
+results\public\SSS\camera.csv,Direction,True,9,9,0.0
+results\public\SSS\camera.csv,PValue,True,9,9,0.0
+results\public\SSS\camera.csv,FDR,True,9,9,0.0
+results\public\SSS\module_coverage.csv,STRUCTURE,True,9,9,0.0
+results\public\SSS\module_coverage.csv,cohort,True,9,9,0.0
+results\public\SSS\module_coverage.csv,module,True,9,9,0.0
+results\public\SSS\module_coverage.csv,frozen_size,True,9,9,0.0
+results\public\SSS\module_coverage.csv,mapped_size,True,9,9,0.0
+results\public\SSS\module_coverage.csv,coverage,True,9,9,0.0
+results\public\SSS\module_coverage.csv,evaluable,True,9,9,0.0
+results\public\SSS\module_sample_scores.csv,STRUCTURE,True,351,351,0.0
+results\public\SSS\module_sample_scores.csv,cohort,True,351,351,0.0
+results\public\SSS\module_sample_scores.csv,module,True,351,351,0.0
+results\public\SSS\module_sample_scores.csv,sample_id,True,351,351,0.0
+results\public\SSS\module_sample_scores.csv,count_column,True,351,351,0.0
+results\public\SSS\module_sample_scores.csv,group,True,351,351,0.0
+results\public\SSS\module_sample_scores.csv,age,True,351,351,0.0
+results\public\SSS\module_sample_scores.csv,raw_rank_score,True,351,351,0.0
+results\public\SSS\module_sample_scores.csv,z_score,True,351,351,0.0
+results\public\SSS\module_score_effects.csv,STRUCTURE,True,30,30,0.0
+results\public\SSS\module_score_effects.csv,beta,True,30,30,0.0
+results\public\SSS\module_score_effects.csv,SE,True,30,30,0.0
+results\public\SSS\module_score_effects.csv,CI_low,True,30,30,0.0
+results\public\SSS\module_score_effects.csv,CI_high,True,30,30,0.0
+results\public\SSS\module_score_effects.csv,statistic,True,30,30,0.0
+results\public\SSS\module_score_effects.csv,PValue,True,30,30,0.0
+results\public\SSS\module_score_effects.csv,N,True,30,30,0.0
+results\public\SSS\module_score_effects.csv,df,True,30,30,0.0
+results\public\SSS\module_score_effects.csv,cohort,True,30,30,0.0
+results\public\SSS\module_score_effects.csv,module,True,30,30,0.0
+results\public\SSS\module_score_effects.csv,model,True,30,30,0.0
+results\public\SSS\mroast.csv,STRUCTURE,True,9,9,0.0
+results\public\SSS\mroast.csv,cohort,True,9,9,0.0
+results\public\SSS\mroast.csv,module,True,9,9,0.0
+results\public\SSS\mroast.csv,NGenes,True,9,9,0.0
+results\public\SSS\mroast.csv,PropDown,True,9,9,0.0
+results\public\SSS\mroast.csv,PropUp,True,9,9,0.0
+results\public\SSS\mroast.csv,Direction,True,9,9,0.0
+results\public\SSS\mroast.csv,PValue,True,9,9,0.0
+results\public\SSS\mroast.csv,FDR,True,9,9,0.0
+results\public\SSS\mroast.csv,PValue.Mixed,True,9,9,0.0
+results\public\SSS\mroast.csv,FDR.Mixed,True,9,9,0.0
+results\public\SSS\normalization.csv,STRUCTURE,True,39,39,0.0
+results\public\SSS\normalization.csv,sample_id,True,39,39,0.0
+results\public\SSS\normalization.csv,count_column,True,39,39,0.0
+results\public\SSS\normalization.csv,library_size,True,39,39,0.0
+results\public\SSS\normalization.csv,TMM_norm_factor,True,39,39,0.0
+results\public\SSS\PCA_scores.csv,STRUCTURE,True,39,39,0.0
+results\public\SSS\PCA_scores.csv,sample_id,True,39,39,0.0
+results\public\SSS\PCA_scores.csv,group,True,39,39,0.0
+results\public\SSS\PCA_scores.csv,PC1,True,39,39,0.0
+results\public\SSS\PCA_scores.csv,PC2,True,39,39,0.0
+results\public\SSS\PCA_scores.csv,PC3,True,39,39,0.0
+results\public\SSS\removed_non_gene_rows.csv,STRUCTURE,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,gene_id,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 1,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 2,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 3,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 4,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 5,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 6,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 7,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 8,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 9,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 10,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 11,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 12,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 13,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 14,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 15,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 16,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 17,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 18,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 19,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 20,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 21,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 22,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 23,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 24,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 25,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 26,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 27,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 28,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 29,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 30,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 31,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 32,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 33,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 34,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 35,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 36,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 37,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 38,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 39,True,0,0,0.0
+results\public\SSS\removed_non_gene_rows.csv,Sample 40,True,0,0,0.0
+results\public\SSS\sample_correlations.csv,STRUCTURE,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Unnamed: 0,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 1,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 2,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 4,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 5,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 6,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 7,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 8,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 9,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 10,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 11,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 12,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 13,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 14,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 15,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 16,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 17,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 18,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 19,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 20,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 21,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 22,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 23,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 24,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 25,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 26,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 27,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 28,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 29,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 30,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 31,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 32,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 33,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 34,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 35,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 36,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 37,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 38,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 39,True,39,39,0.0
+results\public\SSS\sample_correlations.csv,Sample 40,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,STRUCTURE,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,title,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,geo_accession,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,source_name_ch1,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,organism_ch1,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,population,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,sarcopenia status,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,low muscle mass,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,low muscle strength and/or low physical performance,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,sex,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,age (yr),True,39,39,0.0
+results\public\SSS\sample_manifest.csv,tissue,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,platform_id,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,cohort,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,count_column,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,sample_id,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,subject_id,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,group,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,age,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,sex_source,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,batch,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,independence,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,primary_eligible,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,exclusion_reason,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,qc_total_reads,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,qc_unique_reads,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,qc_unique_fraction,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,age_source_unit,True,39,39,0.0
+results\public\SSS\sample_manifest.csv,age_c,True,39,39,0.0
+results\public\SSS\symbol_rows_selected.csv,STRUCTURE,True,14433,14433,0.0
+results\public\SSS\symbol_rows_selected.csv,gene_id,True,14433,14433,0.0
+results\public\SSS\symbol_rows_selected.csv,symbol,True,14433,14433,0.0
+results\public\SSS\symbol_rows_selected.csv,mean_logCPM,True,14433,14433,0.0
+results\public\SSS\voom_logCPM.csv.gz,STRUCTURE,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,gene_id,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,symbol,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 1,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 2,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 4,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 5,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 6,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 7,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 8,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 9,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 10,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 11,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 12,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 13,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 14,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 15,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 16,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 17,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 18,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 19,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 20,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 21,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 22,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 23,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 24,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 25,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 26,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 27,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 28,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 29,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 30,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 31,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 32,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 33,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 34,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 35,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 36,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 37,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 38,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 39,True,21621,21621,0.0
+results\public\SSS\voom_logCPM.csv.gz,Sample 40,True,21621,21621,0.0
+results\public\TUG_module_associations.csv,STRUCTURE,True,7,7,0.0
+results\public\TUG_module_associations.csv,beta,True,7,7,0.0
+results\public\TUG_module_associations.csv,SE,True,7,7,0.0
+results\public\TUG_module_associations.csv,CI_low,True,7,7,0.0
+results\public\TUG_module_associations.csv,CI_high,True,7,7,0.0
+results\public\TUG_module_associations.csv,statistic,True,7,7,0.0
+results\public\TUG_module_associations.csv,PValue,True,7,7,0.0
+results\public\TUG_module_associations.csv,N,True,7,7,0.0
+results\public\TUG_module_associations.csv,df,True,7,7,0.0
+results\public\TUG_module_associations.csv,cohort,True,7,7,0.0
+results\public\TUG_module_associations.csv,module,True,7,7,0.0
+results\public\TUG_module_associations.csv,exposure,True,7,7,0.0
+results\public\TUG_module_associations.csv,validation_status,True,7,7,0.0
+results\public\TUG_module_associations.csv,FDR_9,True,7,7,0.0
+results\external\GSE14901\all_genes_effects.csv.gz,STRUCTURE,True,20848,20848,0.0
+results\external\GSE14901\all_genes_effects.csv.gz,gene_id,True,20848,20848,0.0
+results\external\GSE14901\all_genes_effects.csv.gz,symbol,True,20848,20848,0.0
+results\external\GSE14901\all_genes_effects.csv.gz,log2FC,True,20848,20848,0.0
+results\external\GSE14901\all_genes_effects.csv.gz,SE,True,20848,20848,0.0
+results\external\GSE14901\all_genes_effects.csv.gz,CI_low,True,20848,20848,0.0
+results\external\GSE14901\all_genes_effects.csv.gz,CI_high,True,20848,20848,0.0
+results\external\GSE14901\all_genes_effects.csv.gz,statistic,True,20848,20848,0.0
+results\external\GSE14901\all_genes_effects.csv.gz,PValue,True,20848,20848,0.0
+results\external\GSE14901\all_genes_effects.csv.gz,FDR,True,20848,20848,0.0
+results\external\GSE14901\all_genes_effects.csv.gz,mean_log2_MAS5,True,20848,20848,0.0
+results\external\GSE14901\all_genes_effects.csv.gz,status,True,20848,20848,0.0
+results\external\GSE14901\all_genes_effects.csv.gz,method,True,20848,20848,0.0
+results\external\GSE14901\all_genes_effects.csv.gz,contrast,True,20848,20848,0.0
+results\external\GSE14901\camera.csv,STRUCTURE,True,9,9,0.0
+results\external\GSE14901\camera.csv,cohort,True,9,9,0.0
+results\external\GSE14901\camera.csv,module,True,9,9,0.0
+results\external\GSE14901\camera.csv,NGenes,True,9,9,0.0
+results\external\GSE14901\camera.csv,Direction,True,9,9,0.0
+results\external\GSE14901\camera.csv,PValue,True,9,9,0.0
+results\external\GSE14901\camera.csv,FDR,True,9,9,0.0
+results\external\GSE14901\camera.csv,FDR_family9,True,9,9,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,STRUCTURE,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,gene_id,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_63f165a71cb622b6916ca31d,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_b60ab1bdad69c9dca1fc4db8,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_f35c2a8e4a4b32650d79a7c8,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_5757908345511430795a46bf,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_219a1e87a98d79f1ec3b72aa,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_f7ea472390050bd682a9841f,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_f99cb5d641ad298bd88e9d9c,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_e84e73247e75fa20f6a85b47,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_7fc661e5d89991abe6b87271,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_5a0f6ae05b610854d751a0d6,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_d6335e8570c595330ebca1ad,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_737b714d7502f1c917f07954,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_941256fcc223683c80e3f07d,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_543a36177e484f4e1148b42e,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_00d1bed42008bb63a1bc5a04,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_40184186f6963b925139dcb4,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_0dfa2aa757956d931ae271e6,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_b086333ace2e2a9a5d8d7c00,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_667574f0f28e440553da2b08,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_039aa2402a41515865944e59,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_e73726f5fe5cd884646cf9f2,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_9a3207011ef01ad9c2537ae6,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_bb39a2d1a3ff166ffe88b597,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_ddaae148d560fbb21253b868,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_c4456f255ff61e799f02bb85,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_634a629f95383a5331563370,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_d8c0d470bfde27b5a31a7904,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_ba74108734c040400fb980bc,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_2fa887757919d2c067d4bc68,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_400d788bda1533b00752591b,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_e2f97c0c1d7f33fd0163a6a7,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_6720a2559cd255554fafd428,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_34b44954722e54a5d6069d34,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_e5f3986882d3754fd34bae02,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_a41ec21d756b6faa12012ee6,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_a7ced5e90146ea13eb5014d5,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_2f78d36e65fa8a4bc809ee88,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_cede106dda6d0d3d31628206,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_7f069daf3abd2b2a06453708,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_1d50c2dceb8a7d6f6f23fb5e,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_4a55cd23c641e22b1048a984,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_e1ceaae53aeda019d9a8e10a,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_deef07430e83c4cc18b9357f,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_b5c5ff4ad6f6a3b248d81b78,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_96bd6ad4875c9cbd938728ff,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_e9a1317b9c4e73a702602221,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_a2b70c1300da4a5971983b62,True,20848,20848,0.0
+results\external\GSE14901\log2_MAS5_selected_genes.csv.gz,PUBLIC_SAMPLE_COLUMN_SHA256_a03132eb58959d288a04bb20,True,20848,20848,0.0
+results\external\GSE14901\module_coverage.csv,STRUCTURE,True,9,9,0.0
+results\external\GSE14901\module_coverage.csv,cohort,True,9,9,0.0
+results\external\GSE14901\module_coverage.csv,module,True,9,9,0.0
+results\external\GSE14901\module_coverage.csv,frozen_size,True,9,9,0.0
+results\external\GSE14901\module_coverage.csv,mapped_size,True,9,9,0.0
+results\external\GSE14901\module_coverage.csv,coverage,True,9,9,0.0
+results\external\GSE14901\module_coverage.csv,evaluable,True,9,9,0.0
+results\external\GSE14901\module_sample_scores.csv,STRUCTURE,True,432,432,0.0
+results\external\GSE14901\module_sample_scores.csv,cohort,True,432,432,0.0
+results\external\GSE14901\module_sample_scores.csv,module,True,432,432,0.0
+results\external\GSE14901\module_sample_scores.csv,sample_id,True,432,432,0.0
+results\external\GSE14901\module_sample_scores.csv,count_column,True,432,432,0.0
+results\external\GSE14901\module_sample_scores.csv,subject_id,True,432,432,0.0
+results\external\GSE14901\module_sample_scores.csv,sex,True,432,432,0.0
+results\external\GSE14901\module_sample_scores.csv,group,True,432,432,0.0
+results\external\GSE14901\module_sample_scores.csv,raw_rank_score,True,432,432,0.0
+results\external\GSE14901\module_sample_scores.csv,z_score,True,432,432,0.0
+results\external\GSE14901\module_score_effects.csv,STRUCTURE,True,12,12,0.0
+results\external\GSE14901\module_score_effects.csv,beta,True,12,12,0.0
+results\external\GSE14901\module_score_effects.csv,SE,True,12,12,0.0
+results\external\GSE14901\module_score_effects.csv,CI_low,True,12,12,0.0
+results\external\GSE14901\module_score_effects.csv,CI_high,True,12,12,0.0
+results\external\GSE14901\module_score_effects.csv,statistic,True,12,12,0.0
+results\external\GSE14901\module_score_effects.csv,PValue,True,12,12,0.0
+results\external\GSE14901\module_score_effects.csv,N,True,12,12,0.0
+results\external\GSE14901\module_score_effects.csv,N_subjects,True,12,12,0.0
+results\external\GSE14901\module_score_effects.csv,df,True,12,12,0.0
+results\external\GSE14901\module_score_effects.csv,cohort,True,12,12,0.0
+results\external\GSE14901\module_score_effects.csv,module,True,12,12,0.0
+results\external\GSE14901\module_score_effects.csv,model,True,12,12,0.0
+results\external\GSE14901\module_score_effects.csv,FDR_family9,True,12,12,0.0
+results\external\GSE14901\mroast.csv,STRUCTURE,True,9,9,0.0
+results\external\GSE14901\mroast.csv,cohort,True,9,9,0.0
+results\external\GSE14901\mroast.csv,module,True,9,9,0.0
+results\external\GSE14901\mroast.csv,NGenes,True,9,9,0.0
+results\external\GSE14901\mroast.csv,PropDown,True,9,9,0.0
+results\external\GSE14901\mroast.csv,PropUp,True,9,9,0.0
+results\external\GSE14901\mroast.csv,Direction,True,9,9,0.0
+results\external\GSE14901\mroast.csv,PValue,True,9,9,0.0
+results\external\GSE14901\mroast.csv,FDR,True,9,9,0.0
+results\external\GSE14901\mroast.csv,PValue.Mixed,True,9,9,0.0
+results\external\GSE14901\mroast.csv,FDR.Mixed,True,9,9,0.0
+results\external\GSE14901\mroast.csv,FDR_family9,True,9,9,0.0
+results\external\GSE14901\PCA_scores.csv,STRUCTURE,True,48,48,0.0
+results\external\GSE14901\PCA_scores.csv,sample_id,True,48,48,0.0
+results\external\GSE14901\PCA_scores.csv,subject_id,True,48,48,0.0
+results\external\GSE14901\PCA_scores.csv,group,True,48,48,0.0
+results\external\GSE14901\PCA_scores.csv,PC1,True,48,48,0.0
+results\external\GSE14901\PCA_scores.csv,PC2,True,48,48,0.0
+results\external\GSE14901\PCA_scores.csv,PC3,True,48,48,0.0
+results\external\GSE14901\probe_selection_audit.csv,STRUCTURE,True,54675,54675,0.0
+results\external\GSE14901\probe_selection_audit.csv,probe_id,True,54675,54675,0.0
+results\external\GSE14901\probe_selection_audit.csv,symbol,True,54675,54675,0.0
+results\external\GSE14901\probe_selection_audit.csv,mean_log2_MAS5,True,54675,54675,0.0
+results\external\GSE14901\probe_selection_audit.csv,status,True,54675,54675,0.0
+results\external\GSE14901\sample_correlations.csv,STRUCTURE,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,Unnamed: 0,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_63f165a71cb622b6916ca31d,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_b60ab1bdad69c9dca1fc4db8,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_f35c2a8e4a4b32650d79a7c8,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_5757908345511430795a46bf,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_219a1e87a98d79f1ec3b72aa,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_f7ea472390050bd682a9841f,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_f99cb5d641ad298bd88e9d9c,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_e84e73247e75fa20f6a85b47,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_7fc661e5d89991abe6b87271,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_5a0f6ae05b610854d751a0d6,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_d6335e8570c595330ebca1ad,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_737b714d7502f1c917f07954,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_941256fcc223683c80e3f07d,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_543a36177e484f4e1148b42e,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_00d1bed42008bb63a1bc5a04,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_40184186f6963b925139dcb4,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_0dfa2aa757956d931ae271e6,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_b086333ace2e2a9a5d8d7c00,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_667574f0f28e440553da2b08,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_039aa2402a41515865944e59,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_e73726f5fe5cd884646cf9f2,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_9a3207011ef01ad9c2537ae6,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_bb39a2d1a3ff166ffe88b597,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_ddaae148d560fbb21253b868,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_c4456f255ff61e799f02bb85,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_634a629f95383a5331563370,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_d8c0d470bfde27b5a31a7904,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_ba74108734c040400fb980bc,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_2fa887757919d2c067d4bc68,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_400d788bda1533b00752591b,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_e2f97c0c1d7f33fd0163a6a7,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_6720a2559cd255554fafd428,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_34b44954722e54a5d6069d34,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_e5f3986882d3754fd34bae02,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_a41ec21d756b6faa12012ee6,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_a7ced5e90146ea13eb5014d5,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_2f78d36e65fa8a4bc809ee88,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_cede106dda6d0d3d31628206,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_7f069daf3abd2b2a06453708,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_1d50c2dceb8a7d6f6f23fb5e,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_4a55cd23c641e22b1048a984,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_e1ceaae53aeda019d9a8e10a,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_deef07430e83c4cc18b9357f,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_b5c5ff4ad6f6a3b248d81b78,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_96bd6ad4875c9cbd938728ff,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_e9a1317b9c4e73a702602221,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_a2b70c1300da4a5971983b62,True,48,48,0.0
+results\external\GSE14901\sample_correlations.csv,PUBLIC_SAMPLE_COLUMN_SHA256_a03132eb58959d288a04bb20,True,48,48,0.0
+results\external\GSE14901\sample_manifest.csv,STRUCTURE,True,48,48,0.0
+results\external\GSE14901\sample_manifest.csv,cohort,True,48,48,0.0
+results\external\GSE14901\sample_manifest.csv,sample_id,True,48,48,0.0
+results\external\GSE14901\sample_manifest.csv,count_column,True,48,48,0.0
+results\external\GSE14901\sample_manifest.csv,source_title,True,48,48,0.0
+results\external\GSE14901\sample_manifest.csv,subject_id,True,48,48,0.0
+results\external\GSE14901\sample_manifest.csv,sex,True,48,48,0.0
+results\external\GSE14901\sample_manifest.csv,timepoint,True,48,48,0.0
+results\external\GSE14901\sample_manifest.csv,group,True,48,48,0.0
+results\external\GSE14901\sample_manifest.csv,included_primary,True,48,48,0.0
+results\external\GSE14901\sample_manifest.csv,pairing_source,True,48,48,0.0
+results\external\GSE14901\sample_manifest.csv,sex_source,True,48,48,0.0
+results\external\GSE14901\sex_interactions.csv,STRUCTURE,True,9,9,0.0
+results\external\GSE14901\sex_interactions.csv,cohort,True,9,9,0.0
+results\external\GSE14901\sex_interactions.csv,module,True,9,9,0.0
+results\external\GSE14901\sex_interactions.csv,beta_Male_minus_Female,True,9,9,0.0
+results\external\GSE14901\sex_interactions.csv,SE,True,9,9,0.0
+results\external\GSE14901\sex_interactions.csv,CI_low,True,9,9,0.0
+results\external\GSE14901\sex_interactions.csv,CI_high,True,9,9,0.0
+results\external\GSE14901\sex_interactions.csv,PValue,True,9,9,0.0
+results\external\GSE14901\sex_interactions.csv,N_subjects,True,9,9,0.0
+results\external\GSE14901\sex_interactions.csv,FDR_family9,True,9,9,0.0
+results\external\GSE14901\sex_subgroup_effects.csv,STRUCTURE,True,18,18,0.0
+results\external\GSE14901\sex_subgroup_effects.csv,beta,True,18,18,0.0
+results\external\GSE14901\sex_subgroup_effects.csv,SE,True,18,18,0.0
+results\external\GSE14901\sex_subgroup_effects.csv,CI_low,True,18,18,0.0
+results\external\GSE14901\sex_subgroup_effects.csv,CI_high,True,18,18,0.0
+results\external\GSE14901\sex_subgroup_effects.csv,statistic,True,18,18,0.0
+results\external\GSE14901\sex_subgroup_effects.csv,PValue,True,18,18,0.0
+results\external\GSE14901\sex_subgroup_effects.csv,N,True,18,18,0.0
+results\external\GSE14901\sex_subgroup_effects.csv,N_subjects,True,18,18,0.0
+results\external\GSE14901\sex_subgroup_effects.csv,df,True,18,18,0.0
+results\external\GSE14901\sex_subgroup_effects.csv,cohort,True,18,18,0.0
+results\external\GSE14901\sex_subgroup_effects.csv,module,True,18,18,0.0
+results\external\GSE14901\sex_subgroup_effects.csv,sex,True,18,18,0.0
+results\external\GSE14901\sex_subgroup_effects.csv,FDR_family18,True,18,18,0.0

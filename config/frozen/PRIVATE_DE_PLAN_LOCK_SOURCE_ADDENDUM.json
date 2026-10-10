@@ -1,0 +1,17 @@
+{
+  "time_utc": "2026-09-21T10:17:10.145183+00:00",
+  "stage": "SOURCE_AUDIT_ADDENDUM_BEFORE_NEW_DE_FITS",
+  "original_lock_sha256": "c83a2ba6414f1504a360ac5df34e22f3219b2c2dfc302a918b5536a72532d996",
+  "change": "Source evidence upgraded after read-only supplier directory access; analysis design, samples, filters, models and thresholds unchanged.",
+  "source_verified": "STAR_then_Salmon, gene estimated counts separated from FPKM, exact six-sample extraction identity verified",
+  "still_missing": [
+    "sample-specific effective length",
+    "transcript quant.sf",
+    "reference version",
+    "strandedness",
+    "primary culture-independence record",
+    "batch",
+    "vehicle composition"
+  ],
+  "edgeR_note": "Explicit legacy=TRUE is a fixed alternative QL sensitivity formulation; exact equality to old default edgeR results is not assumed."
+}

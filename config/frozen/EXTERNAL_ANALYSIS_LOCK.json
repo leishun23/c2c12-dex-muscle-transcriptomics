@@ -1,0 +1,62 @@
+{
+  "locked_utc": "2026-09-21T10:20:43.532385+00:00",
+  "status": "LOCKED_BEFORE_NEW_EXTERNAL_ASSOCIATION_RESULTS",
+  "study": "GSE14901",
+  "role": "non_GC_external_disuse_extension",
+  "contrast": "CAST14D_minus_PRECAST",
+  "design": "~ subject_id + group",
+  "group_levels": [
+    "Reference",
+    "Impaired"
+  ],
+  "independent_n": 24,
+  "measurement_n": 48,
+  "excluded_timepoint": "CAST02D",
+  "pairing": "verified official longitudinal study plus subject labels; not inferred from private DEX numbering",
+  "covariates": "subject fixed effects; sex absorbed and not separately estimable; fixed age over 14d",
+  "transform": "log2(pmax(MAS5_signal,1))",
+  "filter": "finite measurements; drop unmapped or multiple-gene-symbol probes; no significance-based filter",
+  "duplicate_symbol": "select maximal mean log2 expression across all 48 primary arrays; stable probe ID lexicographic tie-break; no group label or outcome used",
+  "annotation": "official NCBI GEO GPL570 annotation snapshot",
+  "gene_analysis": "limma lmFit eBayes(trend=TRUE,robust=FALSE); two-sided moderated t",
+  "modules_file": "config/modules_frozen.json",
+  "modules_hash": "873105bdc81dcd4983c96391f280998bee8fe4da9ece3224560510ec14e7f8a2",
+  "module_primary": "camera inter.gene.cor=0.01",
+  "module_sensitivity": "mroast nrot=9999 seed=20260921",
+  "module_thresholds": {
+    "min_genes": 10,
+    "min_coverage": 0.5,
+    "max_genes": 500
+  },
+  "FDR": {
+    "gene": "BH all tested genes",
+    "camera": "BH with n=9 includes all frozen modules",
+    "mroast": "separate sensitivity BH n=9",
+    "rank_score": "separate descriptive BH n=9"
+  },
+  "module_score": "within-sample percentile rank among unique mapped genes; mean frozen-member rank; cohort z across 48 arrays; paired lm subject+group with t CI",
+  "leave_ATP2A2_out": "each eligible module containing ATP2A2; require >=10 remaining genes and full coverage rules",
+  "sex_subgroups": "descriptive paired estimates women and men if both >=10 unique pairs; separate 18-test exploratory FDR, no claim interaction without formal test",
+  "missing": "no imputation; complete subject pairs only; unexpected missing/invalid metadata stops",
+  "seed": 20260921,
+  "network_retrains": 0,
+  "original_result_exposure": "Official study summary includes known mitochondrial effects; new reanalysis outcomes not seen; not prospective validation",
+  "source_sha256": {
+    "data\\public\\external\\GSE14901_series_matrix.txt.gz": "1552d1e2d0586c52ca809260b3b3699e6b4150d88e566f9dc6bc0c6658ea3f55",
+    "data\\public\\external\\GPL570.annot.gz": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394",
+    "data\\public\\external\\GSE14901_sample_manifest.csv": "0dcaa40e46084b9abe4c562cb3c31113933a0fff76bbefe6f99b83d274fe00fe"
+  },
+  "modules_gmt_hash": "352ed64c653b219ffaf26c8640c976d183c876f354af294dd03c269eaae0bcd9",
+  "module_bound_utc": "2026-09-21T10:23:57.003591+00:00",
+  "family_global": "Root harmonization: primary camera BH n=54 across 9 modules x (4 human primary + private + this external study); analogous separate mroast sensitivity family. External-only FDR9 also retained.",
+  "sex_interaction": "Exploratory within-person change difference Male minus Female, 9-module family; no alteration of primary",
+  "script_sha256": "e6663a3199f63248f55b53763a4f7e2a1ab18491763a8488a60e674262836fda",
+  "reporting_group_label": "module_sample_scores group exported Reference/14d; internal model reference Reference and Impaired=14d unchanged",
+  "preexecution_output_format_revision_utc": "2026-09-21T10:24:26.557558+00:00",
+  "preexecution_engineering_fix": {
+    "utc": "2026-09-21T10:24:49.166560+00:00",
+    "issue": "R read.csv parses Python True/False manifest field as character",
+    "fix": "Explicit tolower==true logical conversion; no sample or design changes",
+    "result": "Read-only parse/preflight succeeds, 48 arrays, no analysis executed"
+  }
+}

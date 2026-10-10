@@ -1,20 +1,23 @@
-# v1.0.0 publication candidate
+# v1.0.0 verified Git tag
 
-This is a prepared release note, not evidence that a Git tag or GitHub Release
-already exists. The current repository is private and awaits upload approval.
+The approved scientific snapshot was committed and pushed to the Private
+repository https://github.com/leishun23/c2c12-dex-muscle-transcriptomics. Git tag `v1.0.0` targets commit `c31a4493c468c5f6487786a2d97fe4a282ffcbb5`.
+This is a verified Git tag, not a GitHub Release. No Release was created.
 
-The candidate archives the actual frozen analysis code for the Genes Brief
-Report, GEO accession GSE350219, with only path/dependency/reproducibility adapters.
+The tag archives the actual frozen analysis code for the Genes Brief Report,
+GEO accession GSE350219, with path/dependency/reproducibility adapters only.
 It includes the 200-gene signature, frozen modules, original analysis parameters,
 environment records, summary-level supplementary results and numerical difference
-reports. MIT is the selected code license.
+reports. MIT is the selected code license. The tagged whitelist contains 102
+files, totalling 952,495 bytes; every remote file matched the approved SHA256.
 
 Original counts/MAS5-to-output execution reproduced 118 tables/1906 comparisons
 with zero numerical difference. The portable entry reproduced all 29 frozen table
-components byte-for-byte; individual-level S2b/S2c are not part of the Git upload.
+components byte-for-byte; individual-level S2b/S2c are excluded from GitHub and
+the reviewer code ZIP, which contain 27 summary components.
 
-Create the v1.0.0 tag at the approved commit after upload. Publish a GitHub Release
-only after approval to make the repository public; state the verified tag, commit
-and source-archive hashes. No Zenodo archive or DOI is claimed. If long-term
-archiving is separately authorized, enable the actual repository in Zenodo,
-archive an approved release and verify its issued DOI before citing it.
+The main branch additionally records current publication metadata and confirmed
+culture independence. The scientific tag, code and frozen tables remain unchanged.
+The reviewer ZIP contains the exact tagged files and separate updated metadata.
+The Private repository cannot be accessed directly by anonymous reviewers.
+No public access, GitHub Release, Zenodo archive or DOI has been created or claimed.

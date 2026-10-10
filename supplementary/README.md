@@ -1,7 +1,7 @@
 # Supplementary Tables S1-S7
 
 The manifest lists all 29 frozen scientific CSV components and their hashes.
-Summary-level components are proposed for upload; S2b (individual reference
+Twenty-seven summary-level components are uploaded to the Private repository; S2b (individual reference
 inclusion/exclusion decisions) and S2c (individual retained scores) remain in the
 local audit archive. They are public-data-derived but contain individual phenotype
 and score records, so the entire historical supplementary ZIP is not uploaded.
@@ -21,3 +21,8 @@ deposition-status field predates the newly supplied GSE350219 accession; its
 numeric content is not edited. `metadata_updates.md` documents accession/status
 updates separately. The manuscript cross-reference audit identifies whether the
 current Genes draft uses the same frozen table set.
+
+The unchanged historical Supplementary Methods retains its earlier confirmation
+wording. The author-confirmed independent cultures and GEO accession are recorded
+in `metadata_updates.md`; the revised submission Methods accompanies the reviewer
+code ZIP separately. Frozen tables and their manifest are unchanged.

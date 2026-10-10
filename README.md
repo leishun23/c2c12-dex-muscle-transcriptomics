@@ -107,11 +107,21 @@ the master-generated exit-code/log record and the result comparison report.
 
 ## Version and publication state
 
-MIT was selected by the authors on 11 October 2026. The authenticated account
-created the private repository at
-https://github.com/leishun23/c2c12-dex-muscle-transcriptomics. Code upload awaits
-approval of the reviewed file list; an empty private repository is not a code
-release. `v1.0.0` is the intended
-stable publication version; no tag, public release or archival DOI is claimed
-until actually created and verified. Repository visibility, URL and commit
-will be recorded after authenticated creation and the required upload approval.
+The code uses the MIT License. The verified repository is Private at
+https://github.com/leishun23/c2c12-dex-muscle-transcriptomics. Git tag `v1.0.0` targets the approved scientific commit
+`c31a4493c468c5f6487786a2d97fe4a282ffcbb5` (102 files, 952,495 uncompressed bytes). Every remote file was downloaded
+and verified against the approved SHA256 manifest. The main branch additionally
+contains later publication-status metadata; the scientific tag is unchanged.
+
+Anonymous reviewers cannot directly access the private repository. The separately
+prepared reviewer code ZIP supplies the tagged code plus current submission
+metadata, without raw sequencing, private matrices or individual-level S2b/S2c.
+GitHub contains 27 summary table components, while the full journal table set
+contains 29 components. See `publication_statements.md` for submission wording.
+No GitHub Release, public repository or archival DOI is claimed.
+
+`supplementary/Supplementary_Methods_EN.md` is the unchanged historical source.
+Author-confirmed independent biological replicates (three cultures per group),
+GSE350219 and current archival status supersede its old metadata wording via
+`supplementary/metadata_updates.md`. The revised submission Supplementary Methods
+is distributed separately with the reviewer ZIP. All frozen results remain intact.
